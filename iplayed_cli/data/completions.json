@@ -1,6 +1,495 @@
 [
     {
         "game": {
+            "id": 346035,
+            "slug": "ball-x-pit",
+            "name": "Ball x Pit",
+            "game_type": 0,
+            "game_status": null,
+            "cover": {
+                "id": 463333,
+                "alpha_channel": false,
+                "animated": false,
+                "height": 800,
+                "image_id": "co9xid",
+                "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xid.jpg",
+                "width": 600
+            },
+            "artworks": [
+                {
+                    "id": 218798,
+                    "alpha_channel": false,
+                    "animated": false,
+                    "height": 620,
+                    "image_id": "ar4otq",
+                    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/ar4otq.jpg",
+                    "width": 1920
+                }
+            ],
+            "platforms": [
+                {
+                    "id": 169,
+                    "abbreviation": "Series X|S",
+                    "name": "Xbox Series X|S",
+                    "logo": {
+                        "id": 561,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1200,
+                        "image_id": "plfl",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plfl.jpg",
+                        "width": 1200
+                    }
+                },
+                {
+                    "id": 508,
+                    "abbreviation": "Switch 2",
+                    "name": "Nintendo Switch 2",
+                    "logo": {
+                        "id": 896,
+                        "alpha_channel": false,
+                        "animated": false,
+                        "height": 1080,
+                        "image_id": "plow",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plow.jpg",
+                        "width": 1920
+                    }
+                },
+                {
+                    "id": 34,
+                    "abbreviation": "Android",
+                    "name": "Android",
+                    "logo": {
+                        "id": 831,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 110,
+                        "image_id": "pln3",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pln3.jpg",
+                        "width": 640
+                    }
+                },
+                {
+                    "id": 6,
+                    "abbreviation": "PC",
+                    "name": "PC (Microsoft Windows)",
+                    "logo": {
+                        "id": 670,
+                        "alpha_channel": false,
+                        "animated": false,
+                        "height": 69,
+                        "image_id": "plim",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plim.jpg",
+                        "width": 375
+                    }
+                },
+                {
+                    "id": 39,
+                    "abbreviation": "iOS",
+                    "name": "iOS",
+                    "logo": {
+                        "id": 248,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1000,
+                        "image_id": "pl6w",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl6w.jpg",
+                        "width": 1000
+                    }
+                },
+                {
+                    "id": 167,
+                    "abbreviation": "PS5",
+                    "name": "PlayStation 5",
+                    "logo": {
+                        "id": 892,
+                        "alpha_channel": false,
+                        "animated": false,
+                        "height": 563,
+                        "image_id": "plos",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plos.jpg",
+                        "width": 1000
+                    }
+                },
+                {
+                    "id": 14,
+                    "abbreviation": "Mac",
+                    "name": "Mac",
+                    "logo": {
+                        "id": 867,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 512,
+                        "image_id": "plo3",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plo3.jpg",
+                        "width": 512
+                    }
+                },
+                {
+                    "id": 130,
+                    "abbreviation": "Switch",
+                    "name": "Nintendo Switch",
+                    "logo": {
+                        "id": 606,
+                        "alpha_channel": false,
+                        "animated": false,
+                        "height": 194,
+                        "image_id": "plgu",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plgu.jpg",
+                        "width": 602
+                    }
+                }
+            ],
+            "releases": [],
+            "genres": [
+                {
+                    "id": 5,
+                    "name": "Shooter",
+                    "slug": "shooter",
+                    "url": "https://www.igdb.com/genres/shooter",
+                    "updated_at": 1323289215,
+                    "created_at": 1297639288
+                },
+                {
+                    "id": 32,
+                    "name": "Indie",
+                    "slug": "indie",
+                    "url": "https://www.igdb.com/genres/indie",
+                    "updated_at": 1341431954,
+                    "created_at": 1341431954
+                },
+                {
+                    "id": 33,
+                    "name": "Arcade",
+                    "slug": "arcade",
+                    "url": "https://www.igdb.com/genres/arcade",
+                    "updated_at": 1380971449,
+                    "created_at": 1380971449
+                }
+            ],
+            "game_modes": [
+                {
+                    "id": 1,
+                    "name": "Single player",
+                    "slug": "single-player",
+                    "url": "https://www.igdb.com/game_modes/single-player",
+                    "updated_at": 1323289216,
+                    "created_at": 1298968834
+                }
+            ],
+            "alternative_names": [],
+            "parent_game": null,
+            "version_parent": null,
+            "rating": null,
+            "rating_count": null,
+            "summary": "BALL x PIT is a brick-breaking, ball-fusing, base-building survival roguelite where you battle hordes of monstrous enemies with your arsenal of ricocheting balls.",
+            "dlcs": [],
+            "keywords": [
+                {
+                    "id": 98,
+                    "name": "monsters"
+                },
+                {
+                    "id": 105,
+                    "name": "knights"
+                },
+                {
+                    "id": 166,
+                    "name": "shoot 'em up"
+                },
+                {
+                    "id": 226,
+                    "name": "magic"
+                },
+                {
+                    "id": 250,
+                    "name": "3d"
+                },
+                {
+                    "id": 510,
+                    "name": "crafting"
+                },
+                {
+                    "id": 911,
+                    "name": "bullet hell"
+                },
+                {
+                    "id": 994,
+                    "name": "management"
+                },
+                {
+                    "id": 1065,
+                    "name": "dragon"
+                },
+                {
+                    "id": 1068,
+                    "name": "skeleton"
+                },
+                {
+                    "id": 1103,
+                    "name": "farming"
+                },
+                {
+                    "id": 1165,
+                    "name": "leveling"
+                },
+                {
+                    "id": 1204,
+                    "name": "stylized"
+                },
+                {
+                    "id": 1293,
+                    "name": "achievements"
+                },
+                {
+                    "id": 1403,
+                    "name": "building"
+                },
+                {
+                    "id": 1566,
+                    "name": "upgrade"
+                },
+                {
+                    "id": 1756,
+                    "name": "snake"
+                },
+                {
+                    "id": 1780,
+                    "name": "pixel graphics"
+                },
+                {
+                    "id": 1847,
+                    "name": "bugs"
+                },
+                {
+                    "id": 1884,
+                    "name": "combat"
+                },
+                {
+                    "id": 1905,
+                    "name": "base building"
+                },
+                {
+                    "id": 2109,
+                    "name": "level selection"
+                },
+                {
+                    "id": 2225,
+                    "name": "low-poly"
+                },
+                {
+                    "id": 2657,
+                    "name": "upgradable equipment"
+                },
+                {
+                    "id": 2665,
+                    "name": "potions"
+                },
+                {
+                    "id": 2838,
+                    "name": "brick breaker"
+                },
+                {
+                    "id": 3486,
+                    "name": "boss fight"
+                },
+                {
+                    "id": 4004,
+                    "name": "steam achievements"
+                },
+                {
+                    "id": 4135,
+                    "name": "xbox controller support for pc"
+                },
+                {
+                    "id": 4150,
+                    "name": "steam cloud"
+                },
+                {
+                    "id": 4151,
+                    "name": "steam leaderboards"
+                },
+                {
+                    "id": 4276,
+                    "name": "dualshock 4 support for pc"
+                },
+                {
+                    "id": 4284,
+                    "name": "leveling up"
+                },
+                {
+                    "id": 4286,
+                    "name": "character select screen"
+                },
+                {
+                    "id": 4368,
+                    "name": "mouse"
+                },
+                {
+                    "id": 4397,
+                    "name": "upgradeable weapons"
+                },
+                {
+                    "id": 4407,
+                    "name": "skeletons"
+                },
+                {
+                    "id": 4412,
+                    "name": "rat"
+                },
+                {
+                    "id": 4879,
+                    "name": "potion"
+                },
+                {
+                    "id": 4970,
+                    "name": "fusion"
+                },
+                {
+                    "id": 5116,
+                    "name": "laser"
+                },
+                {
+                    "id": 5661,
+                    "name": "item combination"
+                },
+                {
+                    "id": 6541,
+                    "name": "poisoning"
+                },
+                {
+                    "id": 7423,
+                    "name": "status effects"
+                },
+                {
+                    "id": 16877,
+                    "name": "controller support"
+                },
+                {
+                    "id": 17160,
+                    "name": "increasing difficulty"
+                },
+                {
+                    "id": 17292,
+                    "name": "roguelite"
+                },
+                {
+                    "id": 19649,
+                    "name": "bug"
+                },
+                {
+                    "id": 23970,
+                    "name": "adjustable difficulty"
+                },
+                {
+                    "id": 29033,
+                    "name": "bossfight"
+                },
+                {
+                    "id": 38700,
+                    "name": "mushroom"
+                },
+                {
+                    "id": 38711,
+                    "name": "puns"
+                },
+                {
+                    "id": 38778,
+                    "name": "bosses"
+                },
+                {
+                    "id": 42179,
+                    "name": "crt filter"
+                },
+                {
+                    "id": 42180,
+                    "name": "farm"
+                },
+                {
+                    "id": 42207,
+                    "name": "lava"
+                },
+                {
+                    "id": 42581,
+                    "name": "health"
+                },
+                {
+                    "id": 42659,
+                    "name": "merge"
+                },
+                {
+                    "id": 42663,
+                    "name": "monster"
+                },
+                {
+                    "id": 42787,
+                    "name": "survival shooter"
+                },
+                {
+                    "id": 44592,
+                    "name": "desert"
+                },
+                {
+                    "id": 44629,
+                    "name": "steam families"
+                },
+                {
+                    "id": 44930,
+                    "name": "money"
+                },
+                {
+                    "id": 46225,
+                    "name": "horde survival"
+                },
+                {
+                    "id": 46439,
+                    "name": "cloud saves"
+                },
+                {
+                    "id": 47044,
+                    "name": "dualsense support for pc"
+                },
+                {
+                    "id": 47576,
+                    "name": "upgrades"
+                },
+                {
+                    "id": 47983,
+                    "name": "gold"
+                },
+                {
+                    "id": 48285,
+                    "name": "nextfest june 2025"
+                }
+            ],
+            "created_at": 1748614920,
+            "updated_at": 1795704378,
+            "url": "https://www.igdb.com/games/ball-x-pit",
+            "total_rating": 78.70354036585026,
+            "total_rating_count": 64,
+            "first_release_date": 1760486400
+        },
+        "completion": {
+            "completed_at": "2026-11-27T00:00:00",
+            "hours_played": 21.0,
+            "played_platforms": [
+                {
+                    "id": 6,
+                    "name": "PC (Microsoft Windows)"
+                }
+            ],
+            "played_dlcs": [],
+            "is_favorite": false,
+            "all_achievements_unlocked": false,
+            "backseat_gaming": false,
+            "comments": "",
+            "blurb": "Looks like a mobile game, but it is actually the bastard son of Vampire Survivors",
+            "blurb_author": "N. Moya",
+            "rating": 9.0
+        }
+    },
+    {
+        "game": {
             "id": 325609,
             "slug": "dispatch--3",
             "name": "Dispatch",
