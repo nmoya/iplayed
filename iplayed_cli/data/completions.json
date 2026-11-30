@@ -1,6 +1,214 @@
 [
     {
         "game": {
+            "id": 288741,
+            "slug": "9-kings",
+            "name": "9 Kings",
+            "game_type": 0,
+            "game_status": 4,
+            "cover": {
+                "id": 619860,
+                "alpha_channel": false,
+                "animated": false,
+                "height": 1600,
+                "image_id": "codaac",
+                "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codaac.jpg",
+                "width": 1200
+            },
+            "artworks": [
+                {
+                    "id": 298101,
+                    "alpha_channel": true,
+                    "animated": false,
+                    "height": 2160,
+                    "image_id": "ar6e0l",
+                    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/ar6e0l.jpg",
+                    "width": 3840
+                },
+                {
+                    "id": 167850,
+                    "alpha_channel": false,
+                    "animated": false,
+                    "height": 620,
+                    "image_id": "ar3lii",
+                    "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/ar3lii.jpg",
+                    "width": 1920
+                }
+            ],
+            "platforms": [
+                {
+                    "id": 3,
+                    "abbreviation": "Linux",
+                    "name": "Linux",
+                    "logo": {
+                        "id": 380,
+                        "alpha_channel": false,
+                        "animated": false,
+                        "height": 512,
+                        "image_id": "plak",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plak.jpg",
+                        "width": 512
+                    }
+                },
+                {
+                    "id": 34,
+                    "abbreviation": "Android",
+                    "name": "Android",
+                    "logo": {
+                        "id": 831,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 110,
+                        "image_id": "pln3",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pln3.jpg",
+                        "width": 640
+                    }
+                },
+                {
+                    "id": 6,
+                    "abbreviation": "PC",
+                    "name": "PC (Microsoft Windows)",
+                    "logo": {
+                        "id": 670,
+                        "alpha_channel": false,
+                        "animated": false,
+                        "height": 69,
+                        "image_id": "plim",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plim.jpg",
+                        "width": 375
+                    }
+                },
+                {
+                    "id": 39,
+                    "abbreviation": "iOS",
+                    "name": "iOS",
+                    "logo": {
+                        "id": 248,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 1000,
+                        "image_id": "pl6w",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/pl6w.jpg",
+                        "width": 1000
+                    }
+                },
+                {
+                    "id": 14,
+                    "abbreviation": "Mac",
+                    "name": "Mac",
+                    "logo": {
+                        "id": 867,
+                        "alpha_channel": true,
+                        "animated": false,
+                        "height": 512,
+                        "image_id": "plo3",
+                        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/plo3.jpg",
+                        "width": 512
+                    }
+                }
+            ],
+            "releases": [],
+            "genres": [
+                {
+                    "id": 12,
+                    "name": "Role-playing (RPG)",
+                    "slug": "role-playing-rpg",
+                    "url": "https://www.igdb.com/genres/role-playing-rpg",
+                    "updated_at": 1323289215,
+                    "created_at": 1297639288
+                },
+                {
+                    "id": 15,
+                    "name": "Strategy",
+                    "slug": "strategy",
+                    "url": "https://www.igdb.com/genres/strategy",
+                    "updated_at": 1323289215,
+                    "created_at": 1297639288
+                },
+                {
+                    "id": 35,
+                    "name": "Card & Board Game",
+                    "slug": "card-and-board-game",
+                    "url": "https://www.igdb.com/genres/card-and-board-game",
+                    "updated_at": 1588855092,
+                    "created_at": 1588855092
+                }
+            ],
+            "game_modes": [
+                {
+                    "id": 1,
+                    "name": "Single player",
+                    "slug": "single-player",
+                    "url": "https://www.igdb.com/game_modes/single-player",
+                    "updated_at": 1323289216,
+                    "created_at": 1298968834
+                },
+                {
+                    "id": 2,
+                    "name": "Multiplayer",
+                    "slug": "multiplayer",
+                    "url": "https://www.igdb.com/game_modes/multiplayer",
+                    "updated_at": 1323289216,
+                    "created_at": 1298968853
+                }
+            ],
+            "alternative_names": [],
+            "parent_game": null,
+            "version_parent": null,
+            "rating": null,
+            "rating_count": null,
+            "summary": "A fast-paced roguelike kingdom builder. Grow your empire and fight massive battles against powerful rival kings. Break the game with thousands of insane builds to become the King of Kings.",
+            "dlcs": [],
+            "keywords": [
+                {
+                    "id": 416,
+                    "name": "roguelike"
+                },
+                {
+                    "id": 3533,
+                    "name": "city builder"
+                },
+                {
+                    "id": 25826,
+                    "name": "deck-building"
+                },
+                {
+                    "id": 27419,
+                    "name": "roguelike deckbuilder"
+                },
+                {
+                    "id": 42128,
+                    "name": "card battler"
+                }
+            ],
+            "created_at": 1709179268,
+            "updated_at": 1795916980,
+            "url": "https://www.igdb.com/games/9-kings",
+            "total_rating": 67.48129277589544,
+            "total_rating_count": 21,
+            "first_release_date": 1791763200
+        },
+        "completion": {
+            "completed_at": "2026-11-30T00:00:00",
+            "hours_played": 12.0,
+            "played_platforms": [
+                {
+                    "id": 6,
+                    "name": "PC (Microsoft Windows)"
+                }
+            ],
+            "played_dlcs": [],
+            "is_favorite": false,
+            "all_achievements_unlocked": false,
+            "backseat_gaming": false,
+            "comments": "",
+            "blurb": "The game I wish I had thought of and implemented.",
+            "blurb_author": "N. Moya",
+            "rating": 9.0
+        }
+    },
+    {
+        "game": {
             "id": 346035,
             "slug": "ball-x-pit",
             "name": "Ball x Pit",
