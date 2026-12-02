@@ -30,6 +30,10 @@ os.environ.setdefault("SSG_CONTENT_DIRECTORY", "./tests/.test_ssg/content/games"
 if str(IPLAYED_CLI_DIR) not in sys.path:
     sys.path.insert(0, str(IPLAYED_CLI_DIR))
 
+# The repo-root main.py is imported by tests as a top-level module as well.
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
 
 @pytest.fixture
 def data_entry_factory():
