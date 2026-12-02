@@ -1,0 +1,14 @@
+{
+  "name": "iplayed-ssg-js-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vitest + jsdom tests for the iplayed static site JavaScript (static/js/*.js)",
+  "type": "commonjs",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "jsdom": "31.0.1",
+    "vitest": "5.1.2"
+  }
+}
