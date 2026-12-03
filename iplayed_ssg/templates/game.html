@@ -10,6 +10,8 @@
 {%- elif page.summary %}
 <meta name="description"
     content="{{ page.summary | linebreaksbr | replace(from="<br>", to=" ") | striptags | trim_end_matches(pat=".") | safe }}">
+{%- elif config.description %}
+<meta name="description" content="{{ config.description | safe }}">
 {%- endif %}
 {%- endblock -%}
 
