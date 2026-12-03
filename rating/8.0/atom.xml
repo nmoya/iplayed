@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>iPlayed - 8.0</title>
     <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://nikolasmoya.com/iplayed/rating/8.0/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed"/>
+    <link rel="self" type="application/atom+xml" href="https://iplayed.nikolasmoya.com/rating/8.0/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2026-12-03T00:00:00+00:00</updated>
-    <id>https://nikolasmoya.com/iplayed/rating/8.0/atom.xml</id>
+    <id>https://iplayed.nikolasmoya.com/rating/8.0/atom.xml</id>
     <entry xml:lang="en">
         <title>Planet of Lana</title>
         <published>2026-12-03T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/planet-of-lana/"/>
-        <id>https://nikolasmoya.com/iplayed/games/planet-of-lana/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/planet-of-lana/"/>
+        <id>https://iplayed.nikolasmoya.com/games/planet-of-lana/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/planet-of-lana/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/planet-of-lana/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -39,10 +39,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/god-of-war--1/"/>
-        <id>https://nikolasmoya.com/iplayed/games/god-of-war--1/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/god-of-war--1/"/>
+        <id>https://iplayed.nikolasmoya.com/games/god-of-war--1/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/god-of-war--1/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/god-of-war--1/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -58,10 +58,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/barony/"/>
-        <id>https://nikolasmoya.com/iplayed/games/barony/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/barony/"/>
+        <id>https://iplayed.nikolasmoya.com/games/barony/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/barony/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/barony/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -77,10 +77,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/ship-of-fools/"/>
-        <id>https://nikolasmoya.com/iplayed/games/ship-of-fools/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/ship-of-fools/"/>
+        <id>https://iplayed.nikolasmoya.com/games/ship-of-fools/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/ship-of-fools/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/ship-of-fools/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -96,10 +96,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/ace-combat-7-skies-unknown-top-gun-maverick-ultimate-edition/"/>
-        <id>https://nikolasmoya.com/iplayed/games/ace-combat-7-skies-unknown-top-gun-maverick-ultimate-edition/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/ace-combat-7-skies-unknown-top-gun-maverick-ultimate-edition/"/>
+        <id>https://iplayed.nikolasmoya.com/games/ace-combat-7-skies-unknown-top-gun-maverick-ultimate-edition/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/ace-combat-7-skies-unknown-top-gun-maverick-ultimate-edition/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/ace-combat-7-skies-unknown-top-gun-maverick-ultimate-edition/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -115,10 +115,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/elden-ring-nightreign/"/>
-        <id>https://nikolasmoya.com/iplayed/games/elden-ring-nightreign/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/elden-ring-nightreign/"/>
+        <id>https://iplayed.nikolasmoya.com/games/elden-ring-nightreign/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/elden-ring-nightreign/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/elden-ring-nightreign/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -134,10 +134,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/heroes-of-hammerwatch-ii/"/>
-        <id>https://nikolasmoya.com/iplayed/games/heroes-of-hammerwatch-ii/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/heroes-of-hammerwatch-ii/"/>
+        <id>https://iplayed.nikolasmoya.com/games/heroes-of-hammerwatch-ii/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/heroes-of-hammerwatch-ii/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/heroes-of-hammerwatch-ii/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -153,10 +153,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/sea-of-stars/"/>
-        <id>https://nikolasmoya.com/iplayed/games/sea-of-stars/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/sea-of-stars/"/>
+        <id>https://iplayed.nikolasmoya.com/games/sea-of-stars/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/sea-of-stars/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/sea-of-stars/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -172,10 +172,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/back-4-blood-ultimate-edition/"/>
-        <id>https://nikolasmoya.com/iplayed/games/back-4-blood-ultimate-edition/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/back-4-blood-ultimate-edition/"/>
+        <id>https://iplayed.nikolasmoya.com/games/back-4-blood-ultimate-edition/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/back-4-blood-ultimate-edition/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/back-4-blood-ultimate-edition/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -191,10 +191,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/animal-well/"/>
-        <id>https://nikolasmoya.com/iplayed/games/animal-well/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/animal-well/"/>
+        <id>https://iplayed.nikolasmoya.com/games/animal-well/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/animal-well/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/animal-well/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -210,10 +210,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/dave-the-diver/"/>
-        <id>https://nikolasmoya.com/iplayed/games/dave-the-diver/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/dave-the-diver/"/>
+        <id>https://iplayed.nikolasmoya.com/games/dave-the-diver/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/dave-the-diver/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/dave-the-diver/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -229,10 +229,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/elden-ring-shadow-of-the-erdtree-collectors-edition/"/>
-        <id>https://nikolasmoya.com/iplayed/games/elden-ring-shadow-of-the-erdtree-collectors-edition/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/elden-ring-shadow-of-the-erdtree-collectors-edition/"/>
+        <id>https://iplayed.nikolasmoya.com/games/elden-ring-shadow-of-the-erdtree-collectors-edition/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/elden-ring-shadow-of-the-erdtree-collectors-edition/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/elden-ring-shadow-of-the-erdtree-collectors-edition/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -248,10 +248,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/nioh-2-the-complete-edition/"/>
-        <id>https://nikolasmoya.com/iplayed/games/nioh-2-the-complete-edition/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/nioh-2-the-complete-edition/"/>
+        <id>https://iplayed.nikolasmoya.com/games/nioh-2-the-complete-edition/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/nioh-2-the-complete-edition/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/nioh-2-the-complete-edition/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -267,10 +267,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/diablo-iv/"/>
-        <id>https://nikolasmoya.com/iplayed/games/diablo-iv/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/diablo-iv/"/>
+        <id>https://iplayed.nikolasmoya.com/games/diablo-iv/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/diablo-iv/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/diablo-iv/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -286,10 +286,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/mortal-shell/"/>
-        <id>https://nikolasmoya.com/iplayed/games/mortal-shell/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/mortal-shell/"/>
+        <id>https://iplayed.nikolasmoya.com/games/mortal-shell/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/mortal-shell/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/mortal-shell/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -305,10 +305,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/wo-long-fallen-dynasty/"/>
-        <id>https://nikolasmoya.com/iplayed/games/wo-long-fallen-dynasty/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/wo-long-fallen-dynasty/"/>
+        <id>https://iplayed.nikolasmoya.com/games/wo-long-fallen-dynasty/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/wo-long-fallen-dynasty/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/wo-long-fallen-dynasty/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -324,10 +324,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/age-of-empires/"/>
-        <id>https://nikolasmoya.com/iplayed/games/age-of-empires/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/age-of-empires/"/>
+        <id>https://iplayed.nikolasmoya.com/games/age-of-empires/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/age-of-empires/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/age-of-empires/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -343,10 +343,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/pokemon-red-version/"/>
-        <id>https://nikolasmoya.com/iplayed/games/pokemon-red-version/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/pokemon-red-version/"/>
+        <id>https://iplayed.nikolasmoya.com/games/pokemon-red-version/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/pokemon-red-version/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/pokemon-red-version/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -362,10 +362,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/pokemon-lets-go-eevee/"/>
-        <id>https://nikolasmoya.com/iplayed/games/pokemon-lets-go-eevee/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/pokemon-lets-go-eevee/"/>
+        <id>https://iplayed.nikolasmoya.com/games/pokemon-lets-go-eevee/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/pokemon-lets-go-eevee/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/pokemon-lets-go-eevee/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -381,10 +381,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/counter-strike-condition-zero/"/>
-        <id>https://nikolasmoya.com/iplayed/games/counter-strike-condition-zero/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/counter-strike-condition-zero/"/>
+        <id>https://iplayed.nikolasmoya.com/games/counter-strike-condition-zero/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/counter-strike-condition-zero/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/counter-strike-condition-zero/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -400,10 +400,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/dying-light/"/>
-        <id>https://nikolasmoya.com/iplayed/games/dying-light/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/dying-light/"/>
+        <id>https://iplayed.nikolasmoya.com/games/dying-light/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/dying-light/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/dying-light/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -419,10 +419,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/super-mario-odyssey/"/>
-        <id>https://nikolasmoya.com/iplayed/games/super-mario-odyssey/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/super-mario-odyssey/"/>
+        <id>https://iplayed.nikolasmoya.com/games/super-mario-odyssey/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/super-mario-odyssey/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/super-mario-odyssey/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -438,10 +438,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/need-for-speed-underground-2/"/>
-        <id>https://nikolasmoya.com/iplayed/games/need-for-speed-underground-2/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/need-for-speed-underground-2/"/>
+        <id>https://iplayed.nikolasmoya.com/games/need-for-speed-underground-2/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/need-for-speed-underground-2/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/need-for-speed-underground-2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -457,10 +457,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/metal-gear-solid-v-ground-zeroes/"/>
-        <id>https://nikolasmoya.com/iplayed/games/metal-gear-solid-v-ground-zeroes/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/metal-gear-solid-v-ground-zeroes/"/>
+        <id>https://iplayed.nikolasmoya.com/games/metal-gear-solid-v-ground-zeroes/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/metal-gear-solid-v-ground-zeroes/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/metal-gear-solid-v-ground-zeroes/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -476,10 +476,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/unreal-tournament-2003/"/>
-        <id>https://nikolasmoya.com/iplayed/games/unreal-tournament-2003/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/unreal-tournament-2003/"/>
+        <id>https://iplayed.nikolasmoya.com/games/unreal-tournament-2003/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/unreal-tournament-2003/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/unreal-tournament-2003/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -495,10 +495,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/max-payne-2-the-fall-of-max-payne/"/>
-        <id>https://nikolasmoya.com/iplayed/games/max-payne-2-the-fall-of-max-payne/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/max-payne-2-the-fall-of-max-payne/"/>
+        <id>https://iplayed.nikolasmoya.com/games/max-payne-2-the-fall-of-max-payne/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/max-payne-2-the-fall-of-max-payne/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/max-payne-2-the-fall-of-max-payne/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -514,10 +514,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/minecraft--1/"/>
-        <id>https://nikolasmoya.com/iplayed/games/minecraft--1/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/minecraft--1/"/>
+        <id>https://iplayed.nikolasmoya.com/games/minecraft--1/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/minecraft--1/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/minecraft--1/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -533,10 +533,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/dungeon-crawl-stone-soup/"/>
-        <id>https://nikolasmoya.com/iplayed/games/dungeon-crawl-stone-soup/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/dungeon-crawl-stone-soup/"/>
+        <id>https://iplayed.nikolasmoya.com/games/dungeon-crawl-stone-soup/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/dungeon-crawl-stone-soup/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/dungeon-crawl-stone-soup/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -552,10 +552,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/tropico-6/"/>
-        <id>https://nikolasmoya.com/iplayed/games/tropico-6/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/tropico-6/"/>
+        <id>https://iplayed.nikolasmoya.com/games/tropico-6/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/tropico-6/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/tropico-6/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -571,10 +571,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/the-ascent/"/>
-        <id>https://nikolasmoya.com/iplayed/games/the-ascent/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/the-ascent/"/>
+        <id>https://iplayed.nikolasmoya.com/games/the-ascent/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/the-ascent/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/the-ascent/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -590,10 +590,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/subnautica/"/>
-        <id>https://nikolasmoya.com/iplayed/games/subnautica/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/subnautica/"/>
+        <id>https://iplayed.nikolasmoya.com/games/subnautica/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/subnautica/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/subnautica/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -609,10 +609,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/loop-hero/"/>
-        <id>https://nikolasmoya.com/iplayed/games/loop-hero/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/loop-hero/"/>
+        <id>https://iplayed.nikolasmoya.com/games/loop-hero/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/loop-hero/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/loop-hero/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -628,10 +628,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/uncharted-4-a-thief-s-end/"/>
-        <id>https://nikolasmoya.com/iplayed/games/uncharted-4-a-thief-s-end/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/uncharted-4-a-thief-s-end/"/>
+        <id>https://iplayed.nikolasmoya.com/games/uncharted-4-a-thief-s-end/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/uncharted-4-a-thief-s-end/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/uncharted-4-a-thief-s-end/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -647,10 +647,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/the-legend-of-zelda-breath-of-the-wild/"/>
-        <id>https://nikolasmoya.com/iplayed/games/the-legend-of-zelda-breath-of-the-wild/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/the-legend-of-zelda-breath-of-the-wild/"/>
+        <id>https://iplayed.nikolasmoya.com/games/the-legend-of-zelda-breath-of-the-wild/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/the-legend-of-zelda-breath-of-the-wild/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/the-legend-of-zelda-breath-of-the-wild/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -666,10 +666,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/uncharted-2-among-thieves/"/>
-        <id>https://nikolasmoya.com/iplayed/games/uncharted-2-among-thieves/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/uncharted-2-among-thieves/"/>
+        <id>https://iplayed.nikolasmoya.com/games/uncharted-2-among-thieves/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/uncharted-2-among-thieves/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/uncharted-2-among-thieves/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -685,10 +685,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/mortal-kombat-11/"/>
-        <id>https://nikolasmoya.com/iplayed/games/mortal-kombat-11/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/mortal-kombat-11/"/>
+        <id>https://iplayed.nikolasmoya.com/games/mortal-kombat-11/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/mortal-kombat-11/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/mortal-kombat-11/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -704,10 +704,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/lovers-in-a-dangerous-spacetime/"/>
-        <id>https://nikolasmoya.com/iplayed/games/lovers-in-a-dangerous-spacetime/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/lovers-in-a-dangerous-spacetime/"/>
+        <id>https://iplayed.nikolasmoya.com/games/lovers-in-a-dangerous-spacetime/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/lovers-in-a-dangerous-spacetime/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/lovers-in-a-dangerous-spacetime/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -723,10 +723,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/we-were-here-together/"/>
-        <id>https://nikolasmoya.com/iplayed/games/we-were-here-together/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/we-were-here-together/"/>
+        <id>https://iplayed.nikolasmoya.com/games/we-were-here-together/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/we-were-here-together/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/we-were-here-together/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -742,10 +742,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/trine-4-the-nightmare-prince/"/>
-        <id>https://nikolasmoya.com/iplayed/games/trine-4-the-nightmare-prince/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/trine-4-the-nightmare-prince/"/>
+        <id>https://iplayed.nikolasmoya.com/games/trine-4-the-nightmare-prince/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/trine-4-the-nightmare-prince/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/trine-4-the-nightmare-prince/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -761,10 +761,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/streets-of-rogue/"/>
-        <id>https://nikolasmoya.com/iplayed/games/streets-of-rogue/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/streets-of-rogue/"/>
+        <id>https://iplayed.nikolasmoya.com/games/streets-of-rogue/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/streets-of-rogue/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/streets-of-rogue/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -780,10 +780,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/rise-of-the-tomb-raider-20-year-celebration/"/>
-        <id>https://nikolasmoya.com/iplayed/games/rise-of-the-tomb-raider-20-year-celebration/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/rise-of-the-tomb-raider-20-year-celebration/"/>
+        <id>https://iplayed.nikolasmoya.com/games/rise-of-the-tomb-raider-20-year-celebration/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/rise-of-the-tomb-raider-20-year-celebration/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/rise-of-the-tomb-raider-20-year-celebration/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -799,10 +799,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/marvels-spider-man/"/>
-        <id>https://nikolasmoya.com/iplayed/games/marvels-spider-man/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/marvels-spider-man/"/>
+        <id>https://iplayed.nikolasmoya.com/games/marvels-spider-man/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/marvels-spider-man/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/marvels-spider-man/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -818,10 +818,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/red-dead-redemption-2/"/>
-        <id>https://nikolasmoya.com/iplayed/games/red-dead-redemption-2/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/red-dead-redemption-2/"/>
+        <id>https://iplayed.nikolasmoya.com/games/red-dead-redemption-2/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/red-dead-redemption-2/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/red-dead-redemption-2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -837,10 +837,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/nier-automata/"/>
-        <id>https://nikolasmoya.com/iplayed/games/nier-automata/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/nier-automata/"/>
+        <id>https://iplayed.nikolasmoya.com/games/nier-automata/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/nier-automata/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/nier-automata/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -856,10 +856,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/for-the-king/"/>
-        <id>https://nikolasmoya.com/iplayed/games/for-the-king/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/for-the-king/"/>
+        <id>https://iplayed.nikolasmoya.com/games/for-the-king/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/for-the-king/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/for-the-king/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -875,10 +875,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/valiant-hearts-the-great-war/"/>
-        <id>https://nikolasmoya.com/iplayed/games/valiant-hearts-the-great-war/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/valiant-hearts-the-great-war/"/>
+        <id>https://iplayed.nikolasmoya.com/games/valiant-hearts-the-great-war/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/valiant-hearts-the-great-war/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/valiant-hearts-the-great-war/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -894,10 +894,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/battlefield-1/"/>
-        <id>https://nikolasmoya.com/iplayed/games/battlefield-1/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/battlefield-1/"/>
+        <id>https://iplayed.nikolasmoya.com/games/battlefield-1/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/battlefield-1/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/battlefield-1/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -913,10 +913,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/fez/"/>
-        <id>https://nikolasmoya.com/iplayed/games/fez/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/fez/"/>
+        <id>https://iplayed.nikolasmoya.com/games/fez/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/fez/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/fez/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -932,10 +932,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/letter-quest-remastered-grimms-journey/"/>
-        <id>https://nikolasmoya.com/iplayed/games/letter-quest-remastered-grimms-journey/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/letter-quest-remastered-grimms-journey/"/>
+        <id>https://iplayed.nikolasmoya.com/games/letter-quest-remastered-grimms-journey/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/letter-quest-remastered-grimms-journey/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/letter-quest-remastered-grimms-journey/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -951,10 +951,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/we-were-here/"/>
-        <id>https://nikolasmoya.com/iplayed/games/we-were-here/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/we-were-here/"/>
+        <id>https://iplayed.nikolasmoya.com/games/we-were-here/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/we-were-here/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/we-were-here/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -970,10 +970,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/resident-evil-7-biohazard/"/>
-        <id>https://nikolasmoya.com/iplayed/games/resident-evil-7-biohazard/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/resident-evil-7-biohazard/"/>
+        <id>https://iplayed.nikolasmoya.com/games/resident-evil-7-biohazard/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/resident-evil-7-biohazard/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/resident-evil-7-biohazard/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -989,10 +989,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/injustice-gods-among-us/"/>
-        <id>https://nikolasmoya.com/iplayed/games/injustice-gods-among-us/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/injustice-gods-among-us/"/>
+        <id>https://iplayed.nikolasmoya.com/games/injustice-gods-among-us/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/injustice-gods-among-us/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/injustice-gods-among-us/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1008,10 +1008,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/middle-earth-shadow-of-mordor/"/>
-        <id>https://nikolasmoya.com/iplayed/games/middle-earth-shadow-of-mordor/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/middle-earth-shadow-of-mordor/"/>
+        <id>https://iplayed.nikolasmoya.com/games/middle-earth-shadow-of-mordor/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/middle-earth-shadow-of-mordor/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/middle-earth-shadow-of-mordor/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1027,10 +1027,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/the-talos-principle/"/>
-        <id>https://nikolasmoya.com/iplayed/games/the-talos-principle/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/the-talos-principle/"/>
+        <id>https://iplayed.nikolasmoya.com/games/the-talos-principle/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/the-talos-principle/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/the-talos-principle/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1046,10 +1046,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/alien-isolation/"/>
-        <id>https://nikolasmoya.com/iplayed/games/alien-isolation/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/alien-isolation/"/>
+        <id>https://iplayed.nikolasmoya.com/games/alien-isolation/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/alien-isolation/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/alien-isolation/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1065,10 +1065,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/magic-the-gathering-duels-of-the-planeswalkers-2015/"/>
-        <id>https://nikolasmoya.com/iplayed/games/magic-the-gathering-duels-of-the-planeswalkers-2015/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/magic-the-gathering-duels-of-the-planeswalkers-2015/"/>
+        <id>https://iplayed.nikolasmoya.com/games/magic-the-gathering-duels-of-the-planeswalkers-2015/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/magic-the-gathering-duels-of-the-planeswalkers-2015/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/magic-the-gathering-duels-of-the-planeswalkers-2015/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1084,10 +1084,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/spider-man-2-enter-electro/"/>
-        <id>https://nikolasmoya.com/iplayed/games/spider-man-2-enter-electro/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/spider-man-2-enter-electro/"/>
+        <id>https://iplayed.nikolasmoya.com/games/spider-man-2-enter-electro/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/spider-man-2-enter-electro/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/spider-man-2-enter-electro/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1103,10 +1103,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/grand-theft-auto-v/"/>
-        <id>https://nikolasmoya.com/iplayed/games/grand-theft-auto-v/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/grand-theft-auto-v/"/>
+        <id>https://iplayed.nikolasmoya.com/games/grand-theft-auto-v/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/grand-theft-auto-v/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/grand-theft-auto-v/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1122,10 +1122,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/papers-please/"/>
-        <id>https://nikolasmoya.com/iplayed/games/papers-please/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/papers-please/"/>
+        <id>https://iplayed.nikolasmoya.com/games/papers-please/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/papers-please/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/papers-please/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1141,10 +1141,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/crysis-3/"/>
-        <id>https://nikolasmoya.com/iplayed/games/crysis-3/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/crysis-3/"/>
+        <id>https://iplayed.nikolasmoya.com/games/crysis-3/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/crysis-3/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/crysis-3/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1160,10 +1160,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/game-dev-tycoon/"/>
-        <id>https://nikolasmoya.com/iplayed/games/game-dev-tycoon/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/game-dev-tycoon/"/>
+        <id>https://iplayed.nikolasmoya.com/games/game-dev-tycoon/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/game-dev-tycoon/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/game-dev-tycoon/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1179,10 +1179,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/sid-meiers-civilization-ii/"/>
-        <id>https://nikolasmoya.com/iplayed/games/sid-meiers-civilization-ii/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/sid-meiers-civilization-ii/"/>
+        <id>https://iplayed.nikolasmoya.com/games/sid-meiers-civilization-ii/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/sid-meiers-civilization-ii/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/sid-meiers-civilization-ii/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1198,10 +1198,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/magic-the-gathering-duels-of-the-planeswalkers-2013/"/>
-        <id>https://nikolasmoya.com/iplayed/games/magic-the-gathering-duels-of-the-planeswalkers-2013/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/magic-the-gathering-duels-of-the-planeswalkers-2013/"/>
+        <id>https://iplayed.nikolasmoya.com/games/magic-the-gathering-duels-of-the-planeswalkers-2013/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/magic-the-gathering-duels-of-the-planeswalkers-2013/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/magic-the-gathering-duels-of-the-planeswalkers-2013/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1217,10 +1217,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/diablo-iii/"/>
-        <id>https://nikolasmoya.com/iplayed/games/diablo-iii/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/diablo-iii/"/>
+        <id>https://iplayed.nikolasmoya.com/games/diablo-iii/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/diablo-iii/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/diablo-iii/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1236,10 +1236,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/simcity-2000/"/>
-        <id>https://nikolasmoya.com/iplayed/games/simcity-2000/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/simcity-2000/"/>
+        <id>https://iplayed.nikolasmoya.com/games/simcity-2000/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/simcity-2000/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/simcity-2000/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1255,10 +1255,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/knights-of-pen-and-paper-plus-1-edition/"/>
-        <id>https://nikolasmoya.com/iplayed/games/knights-of-pen-and-paper-plus-1-edition/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/knights-of-pen-and-paper-plus-1-edition/"/>
+        <id>https://iplayed.nikolasmoya.com/games/knights-of-pen-and-paper-plus-1-edition/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/knights-of-pen-and-paper-plus-1-edition/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/knights-of-pen-and-paper-plus-1-edition/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1274,10 +1274,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/terraria/"/>
-        <id>https://nikolasmoya.com/iplayed/games/terraria/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/terraria/"/>
+        <id>https://iplayed.nikolasmoya.com/games/terraria/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/terraria/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/terraria/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1293,10 +1293,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/fruit-ninja/"/>
-        <id>https://nikolasmoya.com/iplayed/games/fruit-ninja/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/fruit-ninja/"/>
+        <id>https://iplayed.nikolasmoya.com/games/fruit-ninja/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/fruit-ninja/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/fruit-ninja/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1312,10 +1312,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/heavy-rain/"/>
-        <id>https://nikolasmoya.com/iplayed/games/heavy-rain/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/heavy-rain/"/>
+        <id>https://iplayed.nikolasmoya.com/games/heavy-rain/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/heavy-rain/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/heavy-rain/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1331,10 +1331,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/crysis-2/"/>
-        <id>https://nikolasmoya.com/iplayed/games/crysis-2/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/crysis-2/"/>
+        <id>https://iplayed.nikolasmoya.com/games/crysis-2/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/crysis-2/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/crysis-2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1350,10 +1350,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/bulletstorm/"/>
-        <id>https://nikolasmoya.com/iplayed/games/bulletstorm/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/bulletstorm/"/>
+        <id>https://iplayed.nikolasmoya.com/games/bulletstorm/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/bulletstorm/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/bulletstorm/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1369,10 +1369,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/littlebigplanet-2/"/>
-        <id>https://nikolasmoya.com/iplayed/games/littlebigplanet-2/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/littlebigplanet-2/"/>
+        <id>https://iplayed.nikolasmoya.com/games/littlebigplanet-2/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/littlebigplanet-2/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/littlebigplanet-2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1388,10 +1388,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/call-of-duty-black-ops/"/>
-        <id>https://nikolasmoya.com/iplayed/games/call-of-duty-black-ops/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/call-of-duty-black-ops/"/>
+        <id>https://iplayed.nikolasmoya.com/games/call-of-duty-black-ops/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/call-of-duty-black-ops/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/call-of-duty-black-ops/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1407,10 +1407,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/counter-strike/"/>
-        <id>https://nikolasmoya.com/iplayed/games/counter-strike/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/counter-strike/"/>
+        <id>https://iplayed.nikolasmoya.com/games/counter-strike/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/counter-strike/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/counter-strike/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1426,10 +1426,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/battlefield-bad-company-2/"/>
-        <id>https://nikolasmoya.com/iplayed/games/battlefield-bad-company-2/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/battlefield-bad-company-2/"/>
+        <id>https://iplayed.nikolasmoya.com/games/battlefield-bad-company-2/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/battlefield-bad-company-2/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/battlefield-bad-company-2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1445,10 +1445,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/the-sims-3/"/>
-        <id>https://nikolasmoya.com/iplayed/games/the-sims-3/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/the-sims-3/"/>
+        <id>https://iplayed.nikolasmoya.com/games/the-sims-3/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/the-sims-3/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/the-sims-3/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1464,10 +1464,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/resident-evil-5/"/>
-        <id>https://nikolasmoya.com/iplayed/games/resident-evil-5/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/resident-evil-5/"/>
+        <id>https://iplayed.nikolasmoya.com/games/resident-evil-5/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/resident-evil-5/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/resident-evil-5/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1483,10 +1483,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/dead-space/"/>
-        <id>https://nikolasmoya.com/iplayed/games/dead-space/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/dead-space/"/>
+        <id>https://iplayed.nikolasmoya.com/games/dead-space/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/dead-space/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/dead-space/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1502,10 +1502,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/burnout-paradise/"/>
-        <id>https://nikolasmoya.com/iplayed/games/burnout-paradise/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/burnout-paradise/"/>
+        <id>https://iplayed.nikolasmoya.com/games/burnout-paradise/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/burnout-paradise/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/burnout-paradise/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1521,10 +1521,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/gran-turismo-5/"/>
-        <id>https://nikolasmoya.com/iplayed/games/gran-turismo-5/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/gran-turismo-5/"/>
+        <id>https://iplayed.nikolasmoya.com/games/gran-turismo-5/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/gran-turismo-5/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/gran-turismo-5/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1540,10 +1540,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/super-mario-galaxy-2/"/>
-        <id>https://nikolasmoya.com/iplayed/games/super-mario-galaxy-2/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/super-mario-galaxy-2/"/>
+        <id>https://iplayed.nikolasmoya.com/games/super-mario-galaxy-2/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/super-mario-galaxy-2/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/super-mario-galaxy-2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1559,10 +1559,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/littlebigplanet/"/>
-        <id>https://nikolasmoya.com/iplayed/games/littlebigplanet/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/littlebigplanet/"/>
+        <id>https://iplayed.nikolasmoya.com/games/littlebigplanet/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/littlebigplanet/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/littlebigplanet/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1578,10 +1578,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/assassin-s-creed-ii/"/>
-        <id>https://nikolasmoya.com/iplayed/games/assassin-s-creed-ii/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/assassin-s-creed-ii/"/>
+        <id>https://iplayed.nikolasmoya.com/games/assassin-s-creed-ii/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/assassin-s-creed-ii/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/assassin-s-creed-ii/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1597,10 +1597,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/dante-s-inferno/"/>
-        <id>https://nikolasmoya.com/iplayed/games/dante-s-inferno/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/dante-s-inferno/"/>
+        <id>https://iplayed.nikolasmoya.com/games/dante-s-inferno/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/dante-s-inferno/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/dante-s-inferno/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1616,10 +1616,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/syphon-filter-3/"/>
-        <id>https://nikolasmoya.com/iplayed/games/syphon-filter-3/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/syphon-filter-3/"/>
+        <id>https://iplayed.nikolasmoya.com/games/syphon-filter-3/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/syphon-filter-3/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/syphon-filter-3/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1635,10 +1635,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/call-of-duty-modern-warfare-2/"/>
-        <id>https://nikolasmoya.com/iplayed/games/call-of-duty-modern-warfare-2/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/call-of-duty-modern-warfare-2/"/>
+        <id>https://iplayed.nikolasmoya.com/games/call-of-duty-modern-warfare-2/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/call-of-duty-modern-warfare-2/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/call-of-duty-modern-warfare-2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1654,10 +1654,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/half-life/"/>
-        <id>https://nikolasmoya.com/iplayed/games/half-life/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/half-life/"/>
+        <id>https://iplayed.nikolasmoya.com/games/half-life/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/half-life/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/half-life/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1673,10 +1673,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/wii-sports-resort/"/>
-        <id>https://nikolasmoya.com/iplayed/games/wii-sports-resort/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/wii-sports-resort/"/>
+        <id>https://iplayed.nikolasmoya.com/games/wii-sports-resort/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/wii-sports-resort/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/wii-sports-resort/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1692,10 +1692,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/unblock-me/"/>
-        <id>https://nikolasmoya.com/iplayed/games/unblock-me/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/unblock-me/"/>
+        <id>https://iplayed.nikolasmoya.com/games/unblock-me/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/unblock-me/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/unblock-me/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1711,10 +1711,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/world-of-warcraft-wrath-of-the-lich-king/"/>
-        <id>https://nikolasmoya.com/iplayed/games/world-of-warcraft-wrath-of-the-lich-king/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/world-of-warcraft-wrath-of-the-lich-king/"/>
+        <id>https://iplayed.nikolasmoya.com/games/world-of-warcraft-wrath-of-the-lich-king/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/world-of-warcraft-wrath-of-the-lich-king/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/world-of-warcraft-wrath-of-the-lich-king/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1730,10 +1730,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/tony-hawk-s-pro-skater-2/"/>
-        <id>https://nikolasmoya.com/iplayed/games/tony-hawk-s-pro-skater-2/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/tony-hawk-s-pro-skater-2/"/>
+        <id>https://iplayed.nikolasmoya.com/games/tony-hawk-s-pro-skater-2/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/tony-hawk-s-pro-skater-2/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/tony-hawk-s-pro-skater-2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1749,10 +1749,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/mario-kart-wii/"/>
-        <id>https://nikolasmoya.com/iplayed/games/mario-kart-wii/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/mario-kart-wii/"/>
+        <id>https://iplayed.nikolasmoya.com/games/mario-kart-wii/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/mario-kart-wii/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/mario-kart-wii/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1768,10 +1768,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/wii-sports/"/>
-        <id>https://nikolasmoya.com/iplayed/games/wii-sports/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/wii-sports/"/>
+        <id>https://iplayed.nikolasmoya.com/games/wii-sports/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/wii-sports/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/wii-sports/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1787,10 +1787,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/metal-slug/"/>
-        <id>https://nikolasmoya.com/iplayed/games/metal-slug/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/metal-slug/"/>
+        <id>https://iplayed.nikolasmoya.com/games/metal-slug/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/metal-slug/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/metal-slug/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1806,10 +1806,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/breath-of-fire-iv/"/>
-        <id>https://nikolasmoya.com/iplayed/games/breath-of-fire-iv/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/breath-of-fire-iv/"/>
+        <id>https://iplayed.nikolasmoya.com/games/breath-of-fire-iv/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/breath-of-fire-iv/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/breath-of-fire-iv/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1825,10 +1825,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/tibia/"/>
-        <id>https://nikolasmoya.com/iplayed/games/tibia/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/tibia/"/>
+        <id>https://iplayed.nikolasmoya.com/games/tibia/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/tibia/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/tibia/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1844,10 +1844,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/quake/"/>
-        <id>https://nikolasmoya.com/iplayed/games/quake/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/quake/"/>
+        <id>https://iplayed.nikolasmoya.com/games/quake/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/quake/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/quake/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1863,10 +1863,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/crash-bandicoot-2-cortex-strikes-back/"/>
-        <id>https://nikolasmoya.com/iplayed/games/crash-bandicoot-2-cortex-strikes-back/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/crash-bandicoot-2-cortex-strikes-back/"/>
+        <id>https://iplayed.nikolasmoya.com/games/crash-bandicoot-2-cortex-strikes-back/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/crash-bandicoot-2-cortex-strikes-back/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/crash-bandicoot-2-cortex-strikes-back/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1882,10 +1882,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/hercs-adventures/"/>
-        <id>https://nikolasmoya.com/iplayed/games/hercs-adventures/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/hercs-adventures/"/>
+        <id>https://iplayed.nikolasmoya.com/games/hercs-adventures/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/hercs-adventures/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/hercs-adventures/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1901,10 +1901,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/luxor/"/>
-        <id>https://nikolasmoya.com/iplayed/games/luxor/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/luxor/"/>
+        <id>https://iplayed.nikolasmoya.com/games/luxor/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/luxor/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/luxor/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1920,10 +1920,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/myst/"/>
-        <id>https://nikolasmoya.com/iplayed/games/myst/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/myst/"/>
+        <id>https://iplayed.nikolasmoya.com/games/myst/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/myst/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/myst/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1939,10 +1939,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/half-life-2/"/>
-        <id>https://nikolasmoya.com/iplayed/games/half-life-2/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/half-life-2/"/>
+        <id>https://iplayed.nikolasmoya.com/games/half-life-2/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/half-life-2/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/half-life-2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1958,10 +1958,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/world-of-warcraft/"/>
-        <id>https://nikolasmoya.com/iplayed/games/world-of-warcraft/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/world-of-warcraft/"/>
+        <id>https://iplayed.nikolasmoya.com/games/world-of-warcraft/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/world-of-warcraft/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/world-of-warcraft/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1977,10 +1977,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/shadow-of-the-colossus/"/>
-        <id>https://nikolasmoya.com/iplayed/games/shadow-of-the-colossus/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/shadow-of-the-colossus/"/>
+        <id>https://iplayed.nikolasmoya.com/games/shadow-of-the-colossus/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/shadow-of-the-colossus/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/shadow-of-the-colossus/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1996,10 +1996,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/max-payne/"/>
-        <id>https://nikolasmoya.com/iplayed/games/max-payne/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/max-payne/"/>
+        <id>https://iplayed.nikolasmoya.com/games/max-payne/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/max-payne/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/max-payne/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2015,10 +2015,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/rollercoaster-tycoon-2/"/>
-        <id>https://nikolasmoya.com/iplayed/games/rollercoaster-tycoon-2/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/rollercoaster-tycoon-2/"/>
+        <id>https://iplayed.nikolasmoya.com/games/rollercoaster-tycoon-2/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/rollercoaster-tycoon-2/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/rollercoaster-tycoon-2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2034,10 +2034,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/counter-strike-source/"/>
-        <id>https://nikolasmoya.com/iplayed/games/counter-strike-source/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/counter-strike-source/"/>
+        <id>https://iplayed.nikolasmoya.com/games/counter-strike-source/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/counter-strike-source/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/counter-strike-source/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2053,10 +2053,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/microsoft-minesweeper/"/>
-        <id>https://nikolasmoya.com/iplayed/games/microsoft-minesweeper/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/microsoft-minesweeper/"/>
+        <id>https://iplayed.nikolasmoya.com/games/microsoft-minesweeper/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/microsoft-minesweeper/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/microsoft-minesweeper/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2072,10 +2072,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/metal-slug-2/"/>
-        <id>https://nikolasmoya.com/iplayed/games/metal-slug-2/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/metal-slug-2/"/>
+        <id>https://iplayed.nikolasmoya.com/games/metal-slug-2/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/metal-slug-2/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/metal-slug-2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2091,10 +2091,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/gran-turismo-2/"/>
-        <id>https://nikolasmoya.com/iplayed/games/gran-turismo-2/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/gran-turismo-2/"/>
+        <id>https://iplayed.nikolasmoya.com/games/gran-turismo-2/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/gran-turismo-2/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/gran-turismo-2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2110,10 +2110,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/crash-bandicoot/"/>
-        <id>https://nikolasmoya.com/iplayed/games/crash-bandicoot/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/crash-bandicoot/"/>
+        <id>https://iplayed.nikolasmoya.com/games/crash-bandicoot/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/crash-bandicoot/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/crash-bandicoot/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2129,10 +2129,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/age-of-mythology-the-titans/"/>
-        <id>https://nikolasmoya.com/iplayed/games/age-of-mythology-the-titans/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/age-of-mythology-the-titans/"/>
+        <id>https://iplayed.nikolasmoya.com/games/age-of-mythology-the-titans/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/age-of-mythology-the-titans/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/age-of-mythology-the-titans/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2148,10 +2148,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/age-of-mythology/"/>
-        <id>https://nikolasmoya.com/iplayed/games/age-of-mythology/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/age-of-mythology/"/>
+        <id>https://iplayed.nikolasmoya.com/games/age-of-mythology/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/age-of-mythology/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/age-of-mythology/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2167,10 +2167,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/battlefield-1942/"/>
-        <id>https://nikolasmoya.com/iplayed/games/battlefield-1942/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/battlefield-1942/"/>
+        <id>https://iplayed.nikolasmoya.com/games/battlefield-1942/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/battlefield-1942/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/battlefield-1942/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2186,10 +2186,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/goldeneye-007/"/>
-        <id>https://nikolasmoya.com/iplayed/games/goldeneye-007/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/goldeneye-007/"/>
+        <id>https://iplayed.nikolasmoya.com/games/goldeneye-007/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/goldeneye-007/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/goldeneye-007/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2205,10 +2205,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/lamborghini-american-challenge/"/>
-        <id>https://nikolasmoya.com/iplayed/games/lamborghini-american-challenge/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/lamborghini-american-challenge/"/>
+        <id>https://iplayed.nikolasmoya.com/games/lamborghini-american-challenge/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/lamborghini-american-challenge/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/lamborghini-american-challenge/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2224,10 +2224,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/speedy-gonzales-los-gatos-bandidos/"/>
-        <id>https://nikolasmoya.com/iplayed/games/speedy-gonzales-los-gatos-bandidos/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/speedy-gonzales-los-gatos-bandidos/"/>
+        <id>https://iplayed.nikolasmoya.com/games/speedy-gonzales-los-gatos-bandidos/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/speedy-gonzales-los-gatos-bandidos/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/speedy-gonzales-los-gatos-bandidos/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -2243,10 +2243,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/super-mario-bros/"/>
-        <id>https://nikolasmoya.com/iplayed/games/super-mario-bros/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/super-mario-bros/"/>
+        <id>https://iplayed.nikolasmoya.com/games/super-mario-bros/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/super-mario-bros/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/super-mario-bros/"></content>
         
     </entry>
 </feed>

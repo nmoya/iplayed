@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>iPlayed - dos</title>
     <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://nikolasmoya.com/iplayed/platforms/dos/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed"/>
+    <link rel="self" type="application/atom+xml" href="https://iplayed.nikolasmoya.com/platforms/dos/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2008-08-25T00:00:00+00:00</updated>
-    <id>https://nikolasmoya.com/iplayed/platforms/dos/atom.xml</id>
+    <id>https://iplayed.nikolasmoya.com/platforms/dos/atom.xml</id>
     <entry xml:lang="en">
         <title>Doom</title>
         <published>2008-08-25T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/doom/"/>
-        <id>https://nikolasmoya.com/iplayed/games/doom/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/doom/"/>
+        <id>https://iplayed.nikolasmoya.com/games/doom/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/doom/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/doom/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -39,10 +39,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/wolfenstein-3d/"/>
-        <id>https://nikolasmoya.com/iplayed/games/wolfenstein-3d/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/wolfenstein-3d/"/>
+        <id>https://iplayed.nikolasmoya.com/games/wolfenstein-3d/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/wolfenstein-3d/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/wolfenstein-3d/"></content>
         
     </entry>
 </feed>

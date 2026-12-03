@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>iPlayed - sport</title>
     <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://nikolasmoya.com/iplayed/genres/sport/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed"/>
+    <link rel="self" type="application/atom+xml" href="https://iplayed.nikolasmoya.com/genres/sport/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2018-10-25T00:00:00+00:00</updated>
-    <id>https://nikolasmoya.com/iplayed/genres/sport/atom.xml</id>
+    <id>https://iplayed.nikolasmoya.com/genres/sport/atom.xml</id>
     <entry xml:lang="en">
         <title>Forza Horizon 4</title>
         <published>2018-10-25T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/forza-horizon-4/"/>
-        <id>https://nikolasmoya.com/iplayed/games/forza-horizon-4/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/forza-horizon-4/"/>
+        <id>https://iplayed.nikolasmoya.com/games/forza-horizon-4/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/forza-horizon-4/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/forza-horizon-4/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -39,10 +39,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/rocket-league/"/>
-        <id>https://nikolasmoya.com/iplayed/games/rocket-league/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/rocket-league/"/>
+        <id>https://iplayed.nikolasmoya.com/games/rocket-league/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/rocket-league/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/rocket-league/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -58,10 +58,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/horizon-chase/"/>
-        <id>https://nikolasmoya.com/iplayed/games/horizon-chase/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/horizon-chase/"/>
+        <id>https://iplayed.nikolasmoya.com/games/horizon-chase/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/horizon-chase/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/horizon-chase/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -77,10 +77,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/sega-bass-fishing/"/>
-        <id>https://nikolasmoya.com/iplayed/games/sega-bass-fishing/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/sega-bass-fishing/"/>
+        <id>https://iplayed.nikolasmoya.com/games/sega-bass-fishing/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/sega-bass-fishing/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/sega-bass-fishing/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -96,10 +96,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/gran-turismo-5/"/>
-        <id>https://nikolasmoya.com/iplayed/games/gran-turismo-5/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/gran-turismo-5/"/>
+        <id>https://iplayed.nikolasmoya.com/games/gran-turismo-5/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/gran-turismo-5/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/gran-turismo-5/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -115,10 +115,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/wii-sports-resort/"/>
-        <id>https://nikolasmoya.com/iplayed/games/wii-sports-resort/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/wii-sports-resort/"/>
+        <id>https://iplayed.nikolasmoya.com/games/wii-sports-resort/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/wii-sports-resort/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/wii-sports-resort/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -134,10 +134,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/tony-hawk-s-pro-skater-2/"/>
-        <id>https://nikolasmoya.com/iplayed/games/tony-hawk-s-pro-skater-2/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/tony-hawk-s-pro-skater-2/"/>
+        <id>https://iplayed.nikolasmoya.com/games/tony-hawk-s-pro-skater-2/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/tony-hawk-s-pro-skater-2/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/tony-hawk-s-pro-skater-2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -153,10 +153,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/supercross-2000/"/>
-        <id>https://nikolasmoya.com/iplayed/games/supercross-2000/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/supercross-2000/"/>
+        <id>https://iplayed.nikolasmoya.com/games/supercross-2000/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/supercross-2000/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/supercross-2000/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -172,10 +172,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/mario-strikers-charged/"/>
-        <id>https://nikolasmoya.com/iplayed/games/mario-strikers-charged/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/mario-strikers-charged/"/>
+        <id>https://iplayed.nikolasmoya.com/games/mario-strikers-charged/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/mario-strikers-charged/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/mario-strikers-charged/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -191,10 +191,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/wii-sports/"/>
-        <id>https://nikolasmoya.com/iplayed/games/wii-sports/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/wii-sports/"/>
+        <id>https://iplayed.nikolasmoya.com/games/wii-sports/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/wii-sports/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/wii-sports/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -210,10 +210,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/nhl-2000/"/>
-        <id>https://nikolasmoya.com/iplayed/games/nhl-2000/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/nhl-2000/"/>
+        <id>https://iplayed.nikolasmoya.com/games/nhl-2000/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/nhl-2000/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/nhl-2000/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -229,10 +229,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/nhl-98/"/>
-        <id>https://nikolasmoya.com/iplayed/games/nhl-98/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/nhl-98/"/>
+        <id>https://iplayed.nikolasmoya.com/games/nhl-98/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/nhl-98/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/nhl-98/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -248,10 +248,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/international-superstar-soccer-deluxe/"/>
-        <id>https://nikolasmoya.com/iplayed/games/international-superstar-soccer-deluxe/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/international-superstar-soccer-deluxe/"/>
+        <id>https://iplayed.nikolasmoya.com/games/international-superstar-soccer-deluxe/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/international-superstar-soccer-deluxe/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/international-superstar-soccer-deluxe/"></content>
         
     </entry>
 </feed>

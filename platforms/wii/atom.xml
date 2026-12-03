@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>iPlayed - wii</title>
     <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://nikolasmoya.com/iplayed/platforms/wii/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed"/>
+    <link rel="self" type="application/atom+xml" href="https://iplayed.nikolasmoya.com/platforms/wii/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2010-05-06T00:00:00+00:00</updated>
-    <id>https://nikolasmoya.com/iplayed/platforms/wii/atom.xml</id>
+    <id>https://iplayed.nikolasmoya.com/platforms/wii/atom.xml</id>
     <entry xml:lang="en">
         <title>Super Mario Galaxy 2</title>
         <published>2010-05-06T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/super-mario-galaxy-2/"/>
-        <id>https://nikolasmoya.com/iplayed/games/super-mario-galaxy-2/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/super-mario-galaxy-2/"/>
+        <id>https://iplayed.nikolasmoya.com/games/super-mario-galaxy-2/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/super-mario-galaxy-2/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/super-mario-galaxy-2/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -39,10 +39,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/wii-sports-resort/"/>
-        <id>https://nikolasmoya.com/iplayed/games/wii-sports-resort/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/wii-sports-resort/"/>
+        <id>https://iplayed.nikolasmoya.com/games/wii-sports-resort/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/wii-sports-resort/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/wii-sports-resort/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -58,10 +58,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/mario-kart-wii/"/>
-        <id>https://nikolasmoya.com/iplayed/games/mario-kart-wii/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/mario-kart-wii/"/>
+        <id>https://iplayed.nikolasmoya.com/games/mario-kart-wii/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/mario-kart-wii/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/mario-kart-wii/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -77,10 +77,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/super-mario-galaxy/"/>
-        <id>https://nikolasmoya.com/iplayed/games/super-mario-galaxy/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/super-mario-galaxy/"/>
+        <id>https://iplayed.nikolasmoya.com/games/super-mario-galaxy/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/super-mario-galaxy/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/super-mario-galaxy/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -96,10 +96,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/harvest-moon-tree-of-tranquility/"/>
-        <id>https://nikolasmoya.com/iplayed/games/harvest-moon-tree-of-tranquility/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/harvest-moon-tree-of-tranquility/"/>
+        <id>https://iplayed.nikolasmoya.com/games/harvest-moon-tree-of-tranquility/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/harvest-moon-tree-of-tranquility/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/harvest-moon-tree-of-tranquility/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -115,10 +115,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/mario-party-8/"/>
-        <id>https://nikolasmoya.com/iplayed/games/mario-party-8/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/mario-party-8/"/>
+        <id>https://iplayed.nikolasmoya.com/games/mario-party-8/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/mario-party-8/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/mario-party-8/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -134,10 +134,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/mario-strikers-charged/"/>
-        <id>https://nikolasmoya.com/iplayed/games/mario-strikers-charged/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/mario-strikers-charged/"/>
+        <id>https://iplayed.nikolasmoya.com/games/mario-strikers-charged/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/mario-strikers-charged/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/mario-strikers-charged/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -153,10 +153,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/super-paper-mario/"/>
-        <id>https://nikolasmoya.com/iplayed/games/super-paper-mario/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/super-paper-mario/"/>
+        <id>https://iplayed.nikolasmoya.com/games/super-paper-mario/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/super-paper-mario/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/super-paper-mario/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -172,10 +172,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/wii-sports/"/>
-        <id>https://nikolasmoya.com/iplayed/games/wii-sports/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/wii-sports/"/>
+        <id>https://iplayed.nikolasmoya.com/games/wii-sports/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/wii-sports/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/wii-sports/"></content>
         
     </entry>
 </feed>

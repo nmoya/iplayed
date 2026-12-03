@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>iPlayed - moba</title>
     <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://nikolasmoya.com/iplayed/genres/moba/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed"/>
+    <link rel="self" type="application/atom+xml" href="https://iplayed.nikolasmoya.com/genres/moba/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2019-03-18T00:00:00+00:00</updated>
-    <id>https://nikolasmoya.com/iplayed/genres/moba/atom.xml</id>
+    <id>https://iplayed.nikolasmoya.com/genres/moba/atom.xml</id>
     <entry xml:lang="en">
         <title>League of Legends</title>
         <published>2019-03-18T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/league-of-legends/"/>
-        <id>https://nikolasmoya.com/iplayed/games/league-of-legends/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/league-of-legends/"/>
+        <id>https://iplayed.nikolasmoya.com/games/league-of-legends/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/league-of-legends/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/league-of-legends/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -39,10 +39,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/heroes-of-the-storm/"/>
-        <id>https://nikolasmoya.com/iplayed/games/heroes-of-the-storm/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/heroes-of-the-storm/"/>
+        <id>https://iplayed.nikolasmoya.com/games/heroes-of-the-storm/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/heroes-of-the-storm/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/heroes-of-the-storm/"></content>
         
     </entry>
 </feed>

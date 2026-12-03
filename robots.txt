@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 Allow: /
-Sitemap: https://nikolasmoya.com/iplayed/sitemap.xml
+Sitemap: https://iplayed.nikolasmoya.com/sitemap.xml

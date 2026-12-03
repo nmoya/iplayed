@@ -2,11 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
     <title>iPlayed - nintendo switch 2</title>
     <subtitle>Games and statistics have always been a part of my life—so I brought them together in a sleek game completionist tracker.</subtitle>
-    <link rel="self" type="application/atom+xml" href="https://nikolasmoya.com/iplayed/platforms/nintendo switch 2/atom.xml"/>
-    <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed"/>
+    <link rel="self" type="application/atom+xml" href="https://iplayed.nikolasmoya.com/platforms/nintendo switch 2/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
     <updated>2025-06-22T00:00:00+00:00</updated>
-    <id>https://nikolasmoya.com/iplayed/platforms/nintendo switch 2/atom.xml</id>
+    <id>https://iplayed.nikolasmoya.com/platforms/nintendo switch 2/atom.xml</id>
     <entry xml:lang="en">
         <title>Mario Kart World</title>
         <published>2025-06-22T00:00:00+00:00</published>
@@ -20,10 +20,10 @@
           </name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://nikolasmoya.com/iplayed/games/mario-kart-world/"/>
-        <id>https://nikolasmoya.com/iplayed/games/mario-kart-world/</id>
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/mario-kart-world/"/>
+        <id>https://iplayed.nikolasmoya.com/games/mario-kart-world/</id>
         
-        <content type="html" xml:base="https://nikolasmoya.com/iplayed/games/mario-kart-world/"></content>
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/mario-kart-world/"></content>
         
     </entry>
 </feed>
