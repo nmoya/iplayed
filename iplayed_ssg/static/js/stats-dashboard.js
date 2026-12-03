@@ -115,10 +115,15 @@
 
             return Array.from({ length: heatmapStripeConfig.stripeCount }, (_, index) => {
                 const isFilled = index < filledStripes;
-                const symbol = isFilled ? heatmapStripeConfig.filledSymbol : heatmapStripeConfig.emptySymbol;
-                const modifier = isFilled ? ' stats-heatmap__stripe--filled' : '';
-                return `<span class="stats-heatmap__stripe${modifier}">${symbol}</span>`;
-            }).join('');
+                const stripe = document.createElement('span');
+                stripe.className = isFilled
+                    ? 'stats-heatmap__stripe stats-heatmap__stripe--filled'
+                    : 'stats-heatmap__stripe';
+                stripe.textContent = isFilled
+                    ? heatmapStripeConfig.filledSymbol
+                    : heatmapStripeConfig.emptySymbol;
+                return stripe;
+            });
         }
 
         function updateTotals(totalHours, totalGames, monthsCovered, avgGamesPerMonth, periodLabel) {
@@ -153,25 +158,28 @@
             if (!els.monthDetail) {
                 return;
             }
-            const heading = `<strong>${monthNames[monthIndex]} ${year}</strong>`;
+            els.monthDetail.replaceChildren();
+            const heading = document.createElement('strong');
+            heading.textContent = `${monthNames[monthIndex]} ${year}`;
             if (!games.length) {
-                els.monthDetail.innerHTML = `${heading}: no completions logged.`;
+                els.monthDetail.append(heading, document.createTextNode(': no completions logged.'));
                 return;
             }
-            const list = games.map((game) => `<li>${game.name}</li>`).join('');
-            els.monthDetail.innerHTML = `
-      ${heading}
-      <ul class="stats-mini-list">
-        ${list}
-      </ul>
-    `;
+            const list = document.createElement('ul');
+            list.className = 'stats-mini-list';
+            games.forEach((game) => {
+                const item = document.createElement('li');
+                item.textContent = game.name;
+                list.appendChild(item);
+            });
+            els.monthDetail.append(heading, list);
         }
 
         function renderHeatmap(year, months) {
             if (!els.heatmap) {
                 return;
             }
-            els.heatmap.innerHTML = '';
+            els.heatmap.replaceChildren();
             const monthIndexes = Array.from({ length: 12 }, (_, index) => index);
             const maxCount = Math.max(1, ...monthIndexes.map((idx) => (months[idx] || []).length));
             let activeCell = null;
@@ -183,14 +191,25 @@
                 cell.type = 'button';
                 cell.className = 'stats-heatmap__cell';
                 cell.dataset.count = value;
-                const stripes = buildCompletionStripes(value, maxCount);
-                cell.innerHTML = `
-        <span class="stats-heatmap__month">${monthNames[index]}</span>
-        <span class="stats-heatmap__value">
-          <span class="stats-heatmap__stripes" aria-hidden="true">${stripes}</span>
-          <span class="sr-only">${value} completions</span>
-        </span>
-      `;
+
+                const monthEl = document.createElement('span');
+                monthEl.className = 'stats-heatmap__month';
+                monthEl.textContent = monthNames[index];
+
+                const stripesEl = document.createElement('span');
+                stripesEl.className = 'stats-heatmap__stripes';
+                stripesEl.setAttribute('aria-hidden', 'true');
+                buildCompletionStripes(value, maxCount).forEach((stripe) => stripesEl.appendChild(stripe));
+
+                const srOnlyEl = document.createElement('span');
+                srOnlyEl.className = 'sr-only';
+                srOnlyEl.textContent = `${value} completions`;
+
+                const valueEl = document.createElement('span');
+                valueEl.className = 'stats-heatmap__value';
+                valueEl.append(stripesEl, srOnlyEl);
+
+                cell.append(monthEl, valueEl);
                 const alpha = 0.08 + (value / maxCount) * 0.92;
                 cell.style.setProperty('--stats-heat-alpha', `${(alpha * 100).toFixed(0)}%`);
 
@@ -207,10 +226,7 @@
                     const curveExponent = 0.65; // <1 biases towards lighter labels for small values
                     const ratio = Math.pow(rawRatio, curveExponent);
                     const mixed = mixColors(lowLabelColor, themeColors.text || '#000000', ratio);
-                    const monthEl = cell.querySelector('.stats-heatmap__month');
-                    if (monthEl) {
-                        monthEl.style.color = value === 0 ? zeroLabelColor : mixed;
-                    }
+                    monthEl.style.color = value === 0 ? zeroLabelColor : mixed;
                 } catch (e) {
                     // If anything goes wrong, leave color as-is.
                 }
@@ -239,7 +255,7 @@
             if (!els.tabs) {
                 return;
             }
-            els.tabs.innerHTML = '';
+            els.tabs.replaceChildren();
             const years = Object.keys(gamesByYearMonth).sort();
             if (!years.length) {
                 if (els.monthDetail) {
@@ -496,9 +512,9 @@
             if (!els.recentList) {
                 return;
             }
-            els.recentList.innerHTML = '';
+            els.recentList.replaceChildren();
             if (!entries.length) {
-                els.recentList.innerHTML = '<p class="stats-empty">No recent completions logged.</p>';
+                els.recentList.appendChild(createEmptyMessage('No recent completions logged.'));
                 return;
             }
 
@@ -547,13 +563,13 @@
             if (!els.topList) {
                 return;
             }
-            els.topList.innerHTML = '';
+            els.topList.replaceChildren();
             const entries = Object.entries(topGamesByGenre).sort(([genreA, infoA], [genreB, infoB]) => {
                 const diff = (infoB?.hours || 0) - (infoA?.hours || 0);
                 return diff !== 0 ? diff : genreA.localeCompare(genreB);
             });
             if (!entries.length) {
-                els.topList.innerHTML = '<p class="stats-empty">No genre data yet.</p>';
+                els.topList.appendChild(createEmptyMessage('No genre data yet.'));
                 return;
             }
             entries.forEach(([genre, info]) => {
@@ -586,11 +602,15 @@
             });
         }
 
-        function createEmptyState(label) {
+        function createEmptyMessage(message) {
             const note = document.createElement('p');
             note.className = 'stats-empty';
-            note.textContent = `No ${label} yet come back after logging more games.`;
+            note.textContent = message;
             return note;
+        }
+
+        function createEmptyState(label) {
+            return createEmptyMessage(`No ${label} yet come back after logging more games.`);
         }
 
         async function loadStats() {

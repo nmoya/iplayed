@@ -8,7 +8,7 @@
  * `Chart` constructor is stubbed.
  */
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
-import { runScript, setBody, click, parseCssColor } from './helpers.js';
+import { runScript, setBody, click, parseCssColor, readScript, listScripts } from './helpers.js';
 
 /** Minimal Chart.js stub: records instances, exposes the mutable defaults the script sets. */
 function installFakeChart() {
@@ -326,5 +326,108 @@ describe('stats-dashboard.js', () => {
     runScript('stats-dashboard.js');
     await new Promise((resolve) => setTimeout(resolve, 10));
     expect(fetchMock).not.toHaveBeenCalled();
+  });
+
+  describe('XSS-safe DOM building', () => {
+    beforeEach(() => {
+      delete window.__pwned;
+    });
+
+    // A game name / genre name that would execute if it were ever parsed as HTML.
+    const XSS_NAME = '<img src=x onerror="window.__pwned=1"><script>window.__pwned=1</script>';
+    const XSS_GENRE = '<b onmouseover="window.__pwned=1">Evil Genre</b>';
+    const XSS_COMPLETIONS = [
+      {
+        game: {
+          slug: 'evil-game',
+          name: XSS_NAME,
+          cover: { url: 'https://img.test/evil.jpg' },
+          genres: [{ name: XSS_GENRE }],
+        },
+        completion: { completed_at: '2024-05-10T12:00:00', hours_played: 2, rating: 8, played_platforms: [{ name: 'PC' }] },
+      },
+    ];
+
+    it('assigns no innerHTML anywhere in static/js', () => {
+      for (const file of listScripts()) {
+        const src = readScript(file);
+        expect(src, `${file} must not assign innerHTML`).not.toMatch(/\.innerHTML\s*=(?!=)/);
+      }
+    });
+
+    it('renders game names in the month detail as text, never as markup', async () => {
+      const { tabs, heatmap, monthDetail } = await setup({ payload: XSS_COMPLETIONS });
+      click(tabs.children[0]); // 2024
+      click(heatmapCells(heatmap)[4]); // May 2024
+      expect(monthDetail.querySelector('strong').textContent).toBe('May 2024');
+      const items = monthDetail.querySelectorAll('.stats-mini-list li');
+      expect(items.length).toBe(1);
+      expect(items[0].textContent).toBe(XSS_NAME);
+      expect(items[0].childElementCount).toBe(0);
+      // nothing from the payload was parsed as an element
+      expect(monthDetail.querySelectorAll('img, script, iframe, svg, b').length).toBe(0);
+      expect(window.__pwned).toBeUndefined();
+    });
+
+    it('renders genre and game names in the top-by-genre list as text', async () => {
+      const { topList } = await setup({ payload: XSS_COMPLETIONS });
+      const genreEl = topList.querySelector('.stats-list__genre');
+      expect(genreEl.textContent).toBe(XSS_GENRE);
+      expect(genreEl.childElementCount).toBe(0);
+      const link = topList.querySelector('a.stats-list__game-link');
+      expect(link.textContent).toBe(XSS_NAME);
+      expect(link.childElementCount).toBe(0);
+      expect(topList.querySelectorAll('img, script, b').length).toBe(0);
+      expect(window.__pwned).toBeUndefined();
+    });
+
+    it('renders recent completion names as text and keeps the cover alt/src as properties', async () => {
+      const { recentList } = await setup({ payload: XSS_COMPLETIONS });
+      const link = recentList.querySelector('a.stats-list__game-link');
+      expect(link.textContent).toBe(XSS_NAME);
+      expect(link.childElementCount).toBe(0);
+      expect(link.getAttribute('href')).toBe('/games/evil-game/');
+      const img = recentList.querySelector('.stats-list__cover img');
+      expect(img.getAttribute('src')).toBe('https://img.test/evil.jpg');
+      expect(img.getAttribute('alt')).toBe(`Cover art for ${XSS_NAME}`);
+      expect(recentList.querySelectorAll('img[onerror], script, b').length).toBe(0);
+      expect(window.__pwned).toBeUndefined();
+    });
+
+    it('never turns a malicious slug into a javascript: href', async () => {
+      const payload = [
+        {
+          game: { slug: 'javascript:alert(1)', name: 'Sneaky', genres: [{ name: 'RPG' }] },
+          completion: { completed_at: '2024-05-10T12:00:00', hours_played: 1, rating: null, played_platforms: [{ name: 'PC' }] },
+        },
+      ];
+      const { recentList, topList } = await setup({ payload });
+      const links = [...recentList.querySelectorAll('a.stats-list__game-link'), ...topList.querySelectorAll('a.stats-list__game-link')];
+      expect(links.length).toBe(2);
+      for (const link of links) {
+        // the permalink is always gamesBaseUrl + slug + '/', resolved against
+        // the page URL, so the protocol can never be javascript:
+        expect(link.getAttribute('href')).toBe('/games/javascript:alert(1)/');
+        expect(link.protocol).not.toBe('javascript:');
+      }
+    });
+
+    it('builds heatmap cells from DOM elements (month label, stripes, sr-only count)', async () => {
+      const { tabs, heatmap } = await setup();
+      const cell = heatmapCells(heatmap)[0];
+      expect(cell.querySelector('.stats-heatmap__month').textContent).toBe('Jan');
+      expect(cell.querySelectorAll('.stats-heatmap__stripes .stats-heatmap__stripe').length).toBe(5);
+      expect(cell.querySelector('.stats-heatmap__value .sr-only').textContent).toBe('0 completions');
+      // switching years re-renders the heatmap by replacing the cells
+      click(tabs.children[0]); // 2024
+      expect(heatmapCells(heatmap).length).toBe(12);
+      expect(heatmapCells(heatmap)[0].querySelector('.sr-only').textContent).toBe('2 completions');
+    });
+
+    it('renders the empty states as paragraph elements with the same text', async () => {
+      const { recentList, topList } = await setup({ payload: [] });
+      expect(recentList.querySelector('p.stats-empty').textContent).toBe('No recent completions logged.');
+      expect(topList.querySelector('p.stats-empty').textContent).toBe('No genre data yet.');
+    });
   });
 });

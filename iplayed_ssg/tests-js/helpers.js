@@ -19,6 +19,14 @@ export function readScript(filename) {
   return fs.readFileSync(path.join(SSG_ROOT, 'static', 'js', filename), 'utf8');
 }
 
+/** List every script shipped in iplayed_ssg/static/js/, sorted by name. */
+export function listScripts() {
+  return fs
+    .readdirSync(path.join(SSG_ROOT, 'static', 'js'))
+    .filter((name) => name.endsWith('.js'))
+    .sort();
+}
+
 /**
  * Evaluate a static/js script inside the jsdom window.
  * `window.eval` runs the code with the jsdom window as its global object, so
