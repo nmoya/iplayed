@@ -1,4 +1,5 @@
-﻿{%- set games_list = games | default(value=[]) -%}
+{%- import "macros/assets.html" as assets -%}
+{%- set games_list = games | default(value=[]) -%}
 {%- set search_enabled = enable_search | default(value=false) -%}
 {%- set show_search = search_enabled and games_list | length > 0 -%}
 
@@ -42,13 +43,13 @@
     {%- set rating_raw = rating_values | first -%}
     {%- set rating_value = rating_raw | float -%}
     {%- set rating_display = rating_raw | trim_end_matches(pat=".0") -%}
-    {%- set rating_percent = (rating_value / 10.0 * 100.0) -%}
+    {%- set rating_pct = (rating_value * 10) | int -%}
     {%- set rating_int = rating_value | int -%}
     {%- else -%}
     {%- set rating_raw = "" -%}
     {%- set rating_value = 0 -%}
     {%- set rating_display = "" -%}
-    {%- set rating_percent = 0 -%}
+    {%- set rating_pct = 0 -%}
     {%- set rating_int = "" -%}
     {%- endif -%}
     {%- set all_achievements_unlocked = page.extra.all_achievements_unlocked | default(value=false) -%}
@@ -108,7 +109,7 @@
                         <span class="game-entry__badge-label">Rating</span>
                         <span class="game-entry__badge-value">{{ rating_display }}/10</span>
                         <span class="game-entry__badge-scale" role="img" aria-label="Rating {{ rating_display }} of 10">
-                            <span style="width: {{ rating_percent }}%;"></span>
+                            <span class="game-entry__badge-scale__fill game-entry__badge-scale__fill--{{ rating_pct }}"></span>
                         </span>
                     </span>
                     {% endif %}
@@ -120,5 +121,5 @@
 </div>
 
 {% if show_search %}
-<script src="{{ get_url(path="js/games-search.js", cachebust=true) }}" defer></script>
+<script src="{{ assets::asset_url(path="js/games-search.js", cachebust=true) }}" defer></script>
 {% endif %}

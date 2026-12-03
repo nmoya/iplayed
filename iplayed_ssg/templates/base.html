@@ -1,3 +1,4 @@
+{%- import "macros/assets.html" as assets -%}
 {%- import "macros/feed.html" as feed_macros -%}
 {%- import "macros/post.html" as post_macros -%}
 
@@ -10,11 +11,11 @@
         {% include "partials/content_security_policy.html" %}
         <title>{%- block title -%}{{ config.title }}{%- endblock -%}</title>
 
-        <link rel="preload" href="{{ get_url(path="fonts/FiraCode-Regular.woff2") }}" as="font" type="font/woff2"
-            crossorigin="anonymous">
-        <link rel="preload" href="{{ get_url(path="fonts/FiraCode-Bold.woff2") }}" as="font" type="font/woff2"
-            crossorigin="anonymous">
-        <link rel="stylesheet" href="{{ get_url(path="css/style.css", cachebust=true) }}">
+        <link rel="preload" href="{{ assets::asset_url(path="fonts/FiraCode-Regular.woff2") }}" as="font"
+            type="font/woff2" crossorigin="anonymous">
+        <link rel="preload" href="{{ assets::asset_url(path="fonts/FiraCode-Bold.woff2") }}" as="font"
+            type="font/woff2" crossorigin="anonymous">
+        <link rel="stylesheet" href="{{ assets::asset_url(path="css/style.css", cachebust=true) }}">
         {%- set extra_stylesheets = [] -%}
         {%- if section and section.extra and section.extra.stylesheets is defined -%}
         {%- set extra_stylesheets = extra_stylesheets | concat(with=section.extra.stylesheets) -%}
@@ -23,12 +24,12 @@
         {%- set extra_stylesheets = extra_stylesheets | concat(with=page.extra.stylesheets) -%}
         {%- endif -%}
         {%- for stylesheet in extra_stylesheets %}
-        <link rel="stylesheet" href="{{ get_url(path=stylesheet, cachebust=true) }}">
+        <link rel="stylesheet" href="{{ assets::asset_url(path=stylesheet, cachebust=true) }}">
         {%- endfor %}
 
         {%- if config.extra.favicon %}
         {% set image_meta = get_image_metadata(path=config.extra.favicon) -%}
-        <link rel="icon" type="{{ image_meta.mime | safe }}" href="{{ get_url(path=config.extra.favicon) }}">
+        <link rel="icon" type="{{ image_meta.mime | safe }}" href="{{ assets::asset_url(path=config.extra.favicon) }}">
         {%- if image_meta.mime is ending_with("png") %}
         {% set resized_image = resize_image(path=config.extra.favicon, width=180, height=180, op="fit") -%}
         <link rel="apple-touch-icon" href="{{ resized_image.url | safe }}">
@@ -39,7 +40,7 @@
         {%- endif %}
 
         {%- if config.extra.close_responsive_menu_on_resize %}
-        <script src="{{ get_url(path="js/auto-close-popover-on-resize.js", cachebust=true) }}" defer></script>
+        <script src="{{ assets::asset_url(path="js/auto-close-popover-on-resize.js", cachebust=true) }}" defer></script>
         {%- endif %}
         {%- set copy_button_enabled = config.extra.copy_button | default(value=false) -%}
         {%- if section and section.extra and section.extra.copy_button is defined -%}
@@ -49,9 +50,9 @@
         {%- set copy_button_enabled = page.extra.copy_button -%}
         {%- endif -%}
         {%- if copy_button_enabled %}
-        <script src="{{ get_url(path="js/copy-code-to-clipboard.js", cachebust=true) }}" defer></script>
+        <script src="{{ assets::asset_url(path="js/copy-code-to-clipboard.js", cachebust=true) }}" defer></script>
         {%- endif %}
-        <!-- <script src="{{ get_url(path="js/theme-switcher.js", cachebust=true) }}" defer></script> -->
+        <!-- <script src="{{ assets::asset_url(path="js/theme-switcher.js", cachebust=true) }}" defer></script> -->
 
         {# Canonical and alternate links -#}
         {% if current_url -%}

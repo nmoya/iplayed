@@ -1,0 +1,15 @@
+{#- Self-relative URLs for static assets.
+
+    `get_url()` only emits absolute URLs (`config.base_url` + path), which is why
+    the head used to load fonts/css/js from the apex site and the CSP had to
+    allowlist that domain. Stripping the configured base_url leaves a
+    root-relative path such as `/css/style.css`, so every asset is fetched from
+    the site's own origin and the CSP can stay at `'self'`. -#}
+{%- macro asset_url(path, cachebust=false, trailing_slash=false) -%}
+    {%- set base = config.base_url | trim_end_matches(pat="/") -%}
+    {%- set url = get_url(path=path, cachebust=cachebust, trailing_slash=trailing_slash) | replace(from=base, to="") -%}
+    {%- if url is not starting_with("/") -%}
+        {%- set url = "/" ~ url -%}
+    {%- endif -%}
+    {{- url -}}
+{%- endmacro -%}

@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{%- import "macros/assets.html" as assets -%}
 
 {%- block title -%}
 {{ taxonomy.name | title }} | {{ config.title }}
@@ -36,5 +37,5 @@
     {% endif %}
 </section>
 
-<script src="{{ get_url(path="js/taxonomy-search.js", cachebust=true) }}" defer></script>
+<script src="{{ assets::asset_url(path="js/taxonomy-search.js", cachebust=true) }}" defer></script>
 {%- endblock -%}

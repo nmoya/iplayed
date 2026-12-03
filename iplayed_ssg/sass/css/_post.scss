@@ -230,6 +230,16 @@
             border-radius: 999px;
             background: var(--accent-color);
         }
+
+        // Width comes from a `--<percent>` modifier class instead of an inline
+        // style attribute so the CSP can drop `style-src-attr 'unsafe-inline'`.
+        &__fill {
+            @for $p from 0 through 100 {
+                &--#{$p} {
+                    width: $p * 1%;
+                }
+            }
+        }
     }
 }
 
@@ -508,6 +518,14 @@ ul.post-meta {
     background: linear-gradient(90deg,
             color-mix(in srgb, var(--accent-color) 80%, transparent),
             color-mix(in srgb, var(--accent-color) 60%, transparent));
+
+    // Width comes from a `--<percent>` modifier class instead of an inline
+    // style attribute so the CSP can drop `style-src-attr 'unsafe-inline'`.
+    @for $p from 0 through 100 {
+        &--#{$p} {
+            width: $p * 1%;
+        }
+    }
 }
 
 .terminal-rating__score {

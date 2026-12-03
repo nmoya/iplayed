@@ -4,8 +4,8 @@
     {#- Allow WebSocket protocol and localhost asset hosts while running `zola serve` -#}
     {%- if config.mode == "serve" -%}
         {%- set connect_src = load_data(literal=`{"directive": "connect-src", "domains": ["'self'", "ws:", "http://127.0.0.1:*", "http://localhost:*"]}`, format="json") -%}
-        {%- set script_src_elem = load_data(literal=`{"directive": "script-src-elem", "domains": ["'self'", "'unsafe-inline'", "http://127.0.0.1:*", "http://localhost:*"]}`, format="json") -%}
-        {%- set style_src_elem = load_data(literal=`{"directive": "style-src-elem", "domains": ["'self'", "'unsafe-inline'", "http://127.0.0.1:*", "http://localhost:*"]}`, format="json") -%}
+        {%- set script_src_elem = load_data(literal=`{"directive": "script-src-elem", "domains": ["'self'", "http://127.0.0.1:*", "http://localhost:*"]}`, format="json") -%}
+        {%- set style_src_elem = load_data(literal=`{"directive": "style-src-elem", "domains": ["'self'", "http://127.0.0.1:*", "http://localhost:*"]}`, format="json") -%}
         {%- set allowed_domains = allowed_domains
             | concat(with=connect_src)
             | concat(with=script_src_elem)
@@ -18,12 +18,6 @@
         {%- set allowed_domains = allowed_domains | concat(with=img_src) -%}
     {%- endif -%}
 
-    {#- Allow inline CSS if Zola syntax highlighting is enabled -#}
-    {%- if config.markdown.highlight_code == true -%}
-        {%- set style_src = load_data(literal=`{"directive": "style-src-attr", "domains": ["'unsafe-inline'"]}`, format="json") -%}
-        {%- set allowed_domains = allowed_domains | concat(with=style_src) -%}
-    {%- endif -%}
-
     {%- set extra_domains = config.extra.content_security_policy.allowed_domains -%}
     {%- set allowed_domains = allowed_domains | concat(with=extra_domains) -%}
     {%- set csp_content = "default-src 'self'" -%}
@@ -32,12 +26,15 @@
         {%- set_global domains = [] -%}
 
         {%- for entry in entries -%}
-            {%- set_global domains = domains | concat(with=entry.domains) | unique -%}
+            {%- set_global domains = domains | concat(with=entry.domains | default(value=[])) | unique -%}
         {%- endfor -%}
 
         {%- set domains = domains | join(sep=" ") -%}
         {%- if domains -%}
             {%- set_global csp_content = csp_content ~ "; " ~ directive ~ " " ~ domains -%}
+        {%- else -%}
+            {#- Value-less directives such as `upgrade-insecure-requests` -#}
+            {%- set_global csp_content = csp_content ~ "; " ~ directive -%}
         {%- endif -%}
     {%- endfor -%}
     <meta http-equiv="Content-Security-Policy" content="{{ csp_content | trim }}">

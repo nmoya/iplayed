@@ -56,12 +56,12 @@
                 {% set rating_raw = rating_values | first %}
                 {% set rating_value = rating_raw | float %}
                 {% set rating_display = rating_raw | trim_end_matches(pat=".0") %}
-                {% set rating_percent = (rating_value / 10.0 * 100.0) %}
+                {% set rating_pct = (rating_value * 10) | int %}
                 <dt class="terminal-meta__label">Rating</dt>
                 <dd class="terminal-meta__value">
                     <div class="terminal-rating" aria-label="Rating: {{ rating_value }} out of 10">
                         <div class="terminal-rating__scale" role="img" aria-label="{{ rating_value }} out of 10">
-                            <span class="terminal-rating__fill" style="width: {{ rating_percent }}%;"></span>
+                            <span class="terminal-rating__fill terminal-rating__fill--{{ rating_pct }}"></span>
                         </div>
                         <span class="terminal-rating__score">{{ rating_display }}/10</span>
                     </div>
