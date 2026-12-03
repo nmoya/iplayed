@@ -108,3 +108,34 @@ consolidate all indexing and ranking signals on the canonical host.
 the `CNAME` files, no template or content file may hardcode either host, and (after
 `zola build`) the generated `public/` output must contain no URL on any other
 `nikolasmoya.com` host.
+
+## Canonical trailing-slash URLs
+
+Every page of the site is emitted as `<path>/index.html`, so the canonical URL of a
+page always ends with a trailing slash: `/games/`, `/games/factorio/`, `/platforms/`,
+and the bare origin `/` for the home page. The non-slash variants (`/games`,
+`/games/factorio`) are duplicates that search engines could index separately, so:
+
+- every internal link the templates generate uses the slash form — `get_url(...)`
+  calls for page paths pass `trailing_slash=true` (the nav `main_menu` entries in
+  `iplayed_ssg/config.toml` all set it, and `partials/menu.html` defaults to it),
+  and `permalink` / `get_taxonomy_url()` values already end with `/`;
+- the logo and 404 "home" links use `get_url(path="", trailing_slash=true)` because
+  `get_url(path="/")` would emit the bare origin without the slash;
+- the dashboard's game links are built in `static/js/stats-dashboard.js` from the
+  `data-games-base-url` attribute, which `templates/index.html` renders as
+  `get_url(path='games', trailing_slash=true)` → `/games/`.
+
+GitHub Pages cannot be configured from this repository (no `_redirects` / `.htaccess`
+support), but it already answers a request for a directory path without the slash —
+`/games` for `games/index.html` — with a permanent `301` redirect to the slash form,
+so no in-repo redirect file is needed. On any other host, the per-page
+`<link rel="canonical">` (rendered from `current_url` in `templates/base.html`) and
+`og:url` consolidate the signals on the slash URL; they are emitted on every rendered
+page and always end with `/`, as do the `sitemap.xml` `<loc>` values and the search
+index permalinks.
+
+`tests/test_trailing_slash.py` locks this contract: no template emits a page link
+without `trailing_slash`, and (after `zola build`) no generated `href`, canonical,
+`og:url`, sitemap `<loc>`, or search-index permalink points at a non-slash URL.
+

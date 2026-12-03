@@ -6,7 +6,9 @@
         {%- if item.url is starting_with("http") -%}
             {%- set url = item.url -%}
         {%- else -%}
-            {%- set trailing_slash = item.trailing_slash | default(value=false) -%}
+            {#- The canonical URL form is the trailing-slash variant, so it is the
+               default for any menu entry that does not opt out explicitly. -#}
+            {%- set trailing_slash = item.trailing_slash | default(value=true) -%}
             {%- set url = get_url(path=item.url, trailing_slash=trailing_slash) -%}
         {%- endif %}
         <li><a href="{{ url | safe }}" {%- if item.new_tab %} target="_blank" {%- endif -%}>{{ item.name }}</a></li>

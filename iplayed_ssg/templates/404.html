@@ -11,6 +11,6 @@ Page not found | {{ config.title }}
 {%- block main -%}
 <section class="framed">
     <h1>404: Page not found...</h1>
-    <p>Sorry, this page doesn't exist. Go back <a href="{{ config.base_url | safe }}">home</a>?</p>
+    <p>Sorry, this page doesn't exist. Go back <a href="{{ get_url(path='', trailing_slash=true, lang=lang) }}">home</a>?</p>
 </section>
 {%- endblock -%}

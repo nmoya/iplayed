@@ -90,7 +90,7 @@
                 <h2>Completions per Platform</h2>
             </header>
             <canvas id="platformHistogram" width="420" height="320" aria-label="Completions per platform"></canvas>
-            <a href="{{ get_url(path='platforms') }}" class="stats-link">Browse platforms</a>
+            <a href="{{ get_url(path='platforms', trailing_slash=true) }}" class="stats-link">Browse platforms</a>
         </article>
 
         <article class="stats-card">
@@ -113,7 +113,7 @@
                 <h2>Top Played Game by Genre</h2>
             </header>
             <div id="topGamesByGenre" class="stats-list" aria-live="polite"></div>
-            <a href="{{ get_url(path='genres') }}" class="stats-link">Explore genres</a>
+            <a href="{{ get_url(path='genres', trailing_slash=true) }}" class="stats-link">Explore genres</a>
         </article>
     </div>
 </section>
