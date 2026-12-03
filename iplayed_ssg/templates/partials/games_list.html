@@ -2,6 +2,14 @@
 {%- set games_list = games | default(value=[]) -%}
 {%- set search_enabled = enable_search | default(value=false) -%}
 {%- set show_search = search_enabled and games_list | length > 0 -%}
+{#- Cards per rendered page when the searchable archive is windowed. -#}
+{%- set page_size = 60 -%}
+{#- Windowed rendering: a searchable list bigger than one page ships its cards
+    inside an inert <template> (not part of the live DOM: no ~10k nodes parsed,
+    no cover images fetched) and games-search.js renders only the visible page
+    while filtering over the full dataset. Smaller lists (taxonomy term pages)
+    keep rendering every card directly. -#}
+{%- set windowed = show_search and games_list | length > page_size -%}
 
 {% if show_search %}
 <section class="games-search" aria-label="Filter games">
@@ -30,7 +38,12 @@
 </section>
 {% endif %}
 
+{% if windowed %}
+<div class="games-listing" data-games-list data-page-size="{{ page_size }}"></div>
+<template data-games-list-store>
+{% else %}
 <div class="games-listing" data-games-list>
+{% endif %}
     {% for page in games_list -%}
     {%- set completed = page.extra.completed_at | default(value=page.date) -%}
     {%- set subtitle = page.extra.subtitle | default(value=page.description | default(value="")) -%}
@@ -61,7 +74,8 @@
         <div class="game-container">
             {%- if page.extra.url_cover_small -%}
             <div class="game-entry__image">
-                <img src="{{ page.extra.url_cover_big | safe }}" alt="{{ page.title | safe }}">
+                <img src="{{ page.extra.url_cover_big | safe }}" alt="{{ page.title | safe }}"
+                    loading="lazy" decoding="async" width="264" height="374">
             </div>
             {%- endif -%}
             <article class="post game-entry__content">
@@ -118,7 +132,21 @@
         </div>
     </div>
     {% endfor -%}
+{% if windowed %}
+</template>
+<nav class="pagination games-pagination" data-games-pagination aria-label="Games archive pages"></nav>
+<noscript>
+    <p class="games-listing__fallback-note">JavaScript is disabled, so the archive is shown as a plain
+        link list. Enable it to browse and search all {{ games_list | length }} games page by page.</p>
+    <ul class="games-listing__fallback">
+        {% for page in games_list %}
+        <li><a href="{{ page.permalink | safe }}">{{ page.title }}</a></li>
+        {% endfor %}
+    </ul>
+</noscript>
+{% else %}
 </div>
+{% endif %}
 
 {% if show_search %}
 <script src="{{ assets::asset_url(path="js/games-search.js", cachebust=true) }}" defer></script>

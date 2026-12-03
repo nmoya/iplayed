@@ -161,6 +161,19 @@
     display: none !important;
 }
 
+// No-JavaScript fallback for the windowed archive: a plain link list rendered
+// inside <noscript> when the cards ship inside the inert <template> store.
+.games-listing__fallback-note {
+    margin: 0 0 10px;
+    font-size: 0.85rem;
+    color: color-mix(in srgb, var(--text-color) 70%, transparent);
+}
+
+.games-listing__fallback {
+    margin: 0;
+    padding-left: 20px;
+}
+
 .game-container {
     display: flex;
     align-items: flex-start;
@@ -175,6 +188,10 @@
 
 .game-entry__image img {
     width: 110px;
+    // The width/height attributes (264x374, the IGDB t_cover_big size) give the
+    // intrinsic aspect ratio, so the box is reserved before the lazy image loads.
+    height: auto;
+    aspect-ratio: 264 / 374;
     border: 2px solid color-mix(in srgb, var(--accent-color) 25%, transparent);
     border-radius: var(--radius);
 }

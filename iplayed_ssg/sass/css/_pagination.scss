@@ -27,6 +27,43 @@
                 text-wrap: nowrap;
                 text-decoration: none;
             }
+
+            // Client-side page buttons (games-search.js renders these into
+            // [data-games-pagination] when the archive is windowed).
+            button {
+                display: inline-flex;
+                align-items: center;
+                background: none;
+                border: none;
+                padding: 0;
+                color: inherit;
+                font: inherit;
+                cursor: pointer;
+                text-wrap: nowrap;
+                text-decoration: none;
+
+                &.is-active {
+                    font-weight: bold;
+                    text-decoration: underline;
+                }
+
+                &:disabled {
+                    opacity: 0.4;
+                    cursor: default;
+                }
+
+                &:focus-visible {
+                    outline: 2px solid var(--accent-color);
+                    outline-offset: 2px;
+                }
+
+                // WCAG 2.5.8 touch target: at least 44px tall on mobile and
+                // coarse-pointer (touch) viewports.
+                @media (max-width: 684px), (pointer: coarse) {
+                    min-height: 44px;
+                    padding-inline: 8px;
+                }
+            }
         }
     }
 }
