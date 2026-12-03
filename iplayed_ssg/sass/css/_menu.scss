@@ -40,7 +40,8 @@
                 display: flex;
                 column-gap: 10px;
                 flex-direction: column;
-                margin-top: calc(40px + var(--line-height));
+                // body padding (20px at this width) + the 44px menu button + gap
+                margin-top: calc(20px + 44px + 10px);
                 margin-inline: auto 20px;
                 max-width: 33vw;
                 width: fit-content;
@@ -59,9 +60,17 @@
         margin-inline-start: 10px;
         padding: 3px 8px;
         height: 100%;
+        align-items: center;
 
         @media (max-width: 684px) {
             display: flex;
+        }
+
+        // WCAG 2.5.8 touch target: at least 44px tall on mobile and
+        // coarse-pointer (touch) viewports.
+        @media (max-width: 684px), (pointer: coarse) {
+            min-height: 44px;
+            padding-inline: 12px;
         }
 
         // Display a down-facing caret using border trick.
