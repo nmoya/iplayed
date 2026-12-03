@@ -424,6 +424,19 @@ describe('stats-dashboard.js', () => {
       expect(heatmapCells(heatmap)[0].querySelector('.sr-only').textContent).toBe('2 completions');
     });
 
+    it('pluralizes the sr-only heatmap count ("1 completion", "N completions")', async () => {
+      const { tabs, heatmap } = await setup();
+      // the latest year (2025) is selected by default; Mar 2025 has exactly 1 completion
+      let cells = heatmapCells(heatmap);
+      expect(cells[2].querySelector('.sr-only').textContent).toBe('1 completion');
+      expect(cells[0].querySelector('.sr-only').textContent).toBe('0 completions');
+      // 2024: Jan has 2, Feb has 1
+      click(tabs.children[0]);
+      cells = heatmapCells(heatmap);
+      expect(cells[0].querySelector('.sr-only').textContent).toBe('2 completions');
+      expect(cells[1].querySelector('.sr-only').textContent).toBe('1 completion');
+    });
+
     it('renders the empty states as paragraph elements with the same text', async () => {
       const { recentList, topList } = await setup({ payload: [] });
       expect(recentList.querySelector('p.stats-empty').textContent).toBe('No recent completions logged.');

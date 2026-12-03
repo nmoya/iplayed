@@ -203,7 +203,7 @@
 
                 const srOnlyEl = document.createElement('span');
                 srOnlyEl.className = 'sr-only';
-                srOnlyEl.textContent = `${value} completions`;
+                srOnlyEl.textContent = `${value} completion${value === 1 ? '' : 's'}`;
 
                 const valueEl = document.createElement('span');
                 valueEl.className = 'stats-heatmap__value';
