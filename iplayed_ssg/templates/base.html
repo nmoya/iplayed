@@ -9,6 +9,10 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         {% include "partials/content_security_policy.html" %}
+        {#- Frame-busting: meta CSP cannot set frame-ancestors, so this external
+            script breaks the page out of any cross-origin <iframe>. Loaded
+            synchronously (no defer) so it runs as early as possible. -#}
+        <script src="{{ assets::asset_url(path="js/frame-bust.js", cachebust=true) }}"></script>
         <title>{%- block title -%}{{ config.title }}{%- endblock -%}</title>
 
         <link rel="preload" href="{{ assets::asset_url(path="fonts/FiraCode-Regular.woff2") }}" as="font"
