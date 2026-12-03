@@ -1,5 +1,8 @@
 iplayed_ssg/public
 nikolasmoya_ssg/public
+# Zola image-processing cache (resize_image/get_image_metadata output written
+# into the source tree by `zola build`)
+iplayed_ssg/static/processed_images
 iplayed_cli/iplayed.users.json
 
 # Created by https://www.gitignore.io/api/node,code,react,macos

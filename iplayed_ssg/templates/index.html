@@ -8,6 +8,8 @@
 {%- block description -%}
 {%- if section.description %}
 <meta name="description" content="{{ section.description | markdown(inline=true) | striptags | safe }}">
+{%- elif config.description %}
+<meta name="description" content="{{ config.description | safe }}">
 {%- endif -%}
 {%- endblock -%}
 

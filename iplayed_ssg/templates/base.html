@@ -97,6 +97,9 @@
         {%- set page_title = page.title | default(value=section.title | default(value=taxonomy.name | capitalize |
         default(value=config.title))) -%}
         <meta property="og:title" content="{{ page_title | replace(from='"', to="&quot;") | safe }}">
+        {% else -%}
+        {#- e.g. the 404 page, which has no current_path -#}
+        <meta property="og:title" content="{{ config.title }}">
         {% endif -%}
 
         {% if page -%}
@@ -106,18 +109,22 @@
         {% endif -%}
 
         {%- set social_image = false -%}
+        {%- set base_path = "" -%}
         {%- if page and page.extra and page.extra.social_media_image is defined -%}
         {%- set social_image = page.extra.social_media_image -%}
+        {%- if page.colocated_path -%}
+        {%- set base_path = page.colocated_path -%}
+        {%- endif -%}
         {%- elif section and section.extra and section.extra.social_media_image is defined -%}
         {%- set social_image = section.extra.social_media_image -%}
-        {%- endif -%}
-        {%- if social_image and social_image.path -%}
-        {%- set base_path = "" -%}
-        {%- if page and page.colocated_path -%}
-        {%- set base_path = page.colocated_path -%}
-        {%- elif section and section.relative_path -%}
+        {%- if section.relative_path -%}
         {%- set base_path = section.relative_path | trim_end_matches(pat="_index.md") -%}
         {%- endif -%}
+        {%- elif config.extra.social_media_image is defined -%}
+        {#- Site-wide default: the path is relative to static/, not to the page. -#}
+        {%- set social_image = config.extra.social_media_image -%}
+        {%- endif -%}
+        {%- if social_image and social_image.path -%}
         {%- set absolute_path = base_path ~ social_image.path -%}
         {%- set image_meta = get_image_metadata(path=absolute_path) -%}
         {%- set resized_image = resize_image(path=absolute_path, width=1200, height=675, op="fit") -%}
@@ -130,6 +137,10 @@
         <meta property="og:image:alt" content="{{ social_image.alt_text | replace(from='"', to=" &quot;") | safe }}">
         {% endif -%}
         <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:image" content="{{ resized_image.url | safe }}">
+        {% if social_image.alt_text -%}
+        <meta name="twitter:image:alt" content="{{ social_image.alt_text | replace(from='"', to=" &quot;") | safe }}">
+        {% endif -%}
         {% endif -%}
 
         {%- if current_url -%}

@@ -35,6 +35,7 @@ bottom_footnotes = true
 close_responsive_menu_on_resize = true
 copy_button = true
 default_language = "en"
+favicon = "favicon.png"
 generate_sitemap = false
 layout = "center"
 locale = "en_US"
@@ -78,6 +79,13 @@ fallback_width = 1280
 [extra.placeholders]
 tags = false
 subtitle = false
+
+# Default link-preview image for every page (base.html falls back to it when a
+# page/section does not set its own extra.social_media_image). Resolved against
+# iplayed_ssg/static/, resized by Zola to 1200x675 for og:image / twitter:image.
+[extra.social_media_image]
+path = "images/og-image.png"
+alt_text = "The iPlayed logo: a retro handheld console with a checklist on its screen, on a dark background"
 
 [extra.home]
 title = "iPlayed"
