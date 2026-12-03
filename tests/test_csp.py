@@ -45,7 +45,6 @@ ASSET_TEMPLATES = [
     INDEX_HTML,
     TEMPLATES_DIR / "taxonomy_list.html",
     TEMPLATES_DIR / "partials" / "games_list.html",
-    TEMPLATES_DIR / "partials" / "footer.html",
 ]
 
 

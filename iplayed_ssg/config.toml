@@ -83,7 +83,6 @@ title = "iPlayed"
 subtitle = ""
 glitch = true
 logo = { enabled = false, height = "100", width = "100" }
-footer = true
 
 [slugify]
 paths = "safe"
