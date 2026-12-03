@@ -209,7 +209,26 @@
     border-radius: 4px;
     padding: 14px 10px;
     text-align: center;
-    color: var(--background-color);
+    // WCAG AA (>= 4.5:1): the cell background is var(--accent-color) at a
+    // per-cell alpha (--stats-heat-alpha) blended over the page, so a single
+    // text color cannot contrast everywhere. static/js/stats-dashboard.js
+    // measures the blended background per cell and sets data-heat-fg to
+    // "text" (default below), "bg", "white" or "black" — light text on dark
+    // cells, dark text on light cells.
+    color: var(--text-color);
+
+    &[data-heat-fg="bg"] {
+        color: var(--background-color);
+    }
+
+    &[data-heat-fg="white"] {
+        color: #fff;
+    }
+
+    &[data-heat-fg="black"] {
+        color: #000;
+    }
+
     display: flex;
     flex-direction: column;
     gap: 6px;

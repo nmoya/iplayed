@@ -32,15 +32,21 @@
         };
 
         const charts = {};
-        const rootStyles = getComputedStyle(document.documentElement);
-        const themeColors = {
-            text: rootStyles.getPropertyValue('--text-color').trim() || '#ffffff',
-            accent: rootStyles.getPropertyValue('--accent-color').trim() || '#ffa86a',
-            accentSoft: 'rgba(255, 168, 106, 0.6)',
-            highlight: 'rgba(255, 153, 102, 0.9)',
-            grid: 'rgba(255, 255, 255, 0.12)',
-            tooltipBg: 'rgba(0, 0, 0, 0.85)'
-        };
+
+        function readThemeColors() {
+            const styles = getComputedStyle(document.documentElement);
+            return {
+                text: styles.getPropertyValue('--text-color').trim() || '#ffffff',
+                accent: styles.getPropertyValue('--accent-color').trim() || '#ffa86a',
+                background: styles.getPropertyValue('--background-color').trim() || '#211f1a',
+                accentSoft: 'rgba(255, 168, 106, 0.6)',
+                highlight: 'rgba(255, 153, 102, 0.9)',
+                grid: 'rgba(255, 255, 255, 0.12)',
+                tooltipBg: 'rgba(0, 0, 0, 0.85)'
+            };
+        }
+
+        let themeColors = readThemeColors();
 
         // Color helper: parse common color formats and mix two colors.
         function parseColorString(col) {
@@ -83,6 +89,83 @@
             const g = clamp(a.g * (1 - t) + b.g * t);
             const bl = clamp(a.b * (1 - t) + b.b * t);
             return `rgb(${r}, ${g}, ${bl})`;
+        }
+
+        // WCAG 2.x relative luminance and contrast ratio
+        // (https://www.w3.org/TR/WCAG21/#dfn-relative-luminance,
+        //  https://www.w3.org/TR/WCAG21/#dfn-contrast-ratio).
+        function channelLuminance(value) {
+            const s = value / 255;
+            return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+        }
+
+        function relativeLuminance(color) {
+            return 0.2126 * channelLuminance(color.r)
+                + 0.7152 * channelLuminance(color.g)
+                + 0.0722 * channelLuminance(color.b);
+        }
+
+        function contrastRatio(luminanceA, luminanceB) {
+            const lighter = Math.max(luminanceA, luminanceB);
+            const darker = Math.min(luminanceA, luminanceB);
+            return (lighter + 0.05) / (darker + 0.05);
+        }
+
+        // Alpha-composite `top` over `bottom` in sRGB, the way the browser
+        // paints `color-mix(in srgb, ...)` results that still have alpha.
+        function compositeOver(top, bottom, alpha) {
+            const clamp = (v) => Math.max(0, Math.min(255, Math.round(v)));
+            return {
+                r: clamp(top.r * alpha + bottom.r * (1 - alpha)),
+                g: clamp(top.g * alpha + bottom.g * (1 - alpha)),
+                b: clamp(top.b * alpha + bottom.b * (1 - alpha))
+            };
+        }
+
+        // WCAG AA requires >= 4.5:1 for normal text. A heatmap cell paints
+        // var(--accent-color) at a per-cell alpha (--stats-heat-alpha) over
+        // the .stats-card backdrop, so no single text color contrasts
+        // everywhere: the foreground is picked per cell from the theme colors
+        // based on the blended background's luminance (light text below the
+        // threshold, dark text above it). sass/css/_stats.scss maps the
+        // resulting [data-heat-fg] value to the matching color.
+        const WCAG_AA_CONTRAST = 4.5;
+        // Small margin on top of 4.5:1 so 8-bit color rounding can never dip below AA.
+        const HEATMAP_FG_MIN_RATIO = WCAG_AA_CONTRAST + 0.1;
+        // .stats-card background: color-mix(in srgb, var(--background-color) 75%, #050505)
+        const STATS_CARD_BACKDROP = { color: { r: 5, g: 5, b: 5 }, mix: 0.75 };
+
+        function heatmapBackdrop() {
+            return compositeOver(parseColorString(themeColors.background), STATS_CARD_BACKDROP.color, STATS_CARD_BACKDROP.mix);
+        }
+
+        function pickHeatmapForeground(alpha) {
+            const cellBackground = compositeOver(parseColorString(themeColors.accent), heatmapBackdrop(), alpha);
+            const cellLuminance = relativeLuminance(cellBackground);
+            const themeCandidates = [
+                { fg: 'text', ratio: contrastRatio(cellLuminance, relativeLuminance(parseColorString(themeColors.text))) },
+                { fg: 'bg', ratio: contrastRatio(cellLuminance, relativeLuminance(parseColorString(themeColors.background))) }
+            ].sort((a, b) => b.ratio - a.ratio);
+            if (themeCandidates[0].ratio >= HEATMAP_FG_MIN_RATIO) {
+                return themeCandidates[0].fg;
+            }
+            // Neither theme color reaches AA on this background; of pure white
+            // and pure black at least one always does (>= ~4.58:1 on any color).
+            return contrastRatio(cellLuminance, 1) >= contrastRatio(cellLuminance, 0) ? 'white' : 'black';
+        }
+
+        function refreshHeatmapCellForegrounds() {
+            if (!els.heatmap) {
+                return;
+            }
+            Array.from(els.heatmap.children).forEach((cell) => {
+                if (!(cell instanceof HTMLElement)) {
+                    return;
+                }
+                const alphaPercent = parseFloat(cell.style.getPropertyValue('--stats-heat-alpha'));
+                const alpha = Number.isFinite(alphaPercent) ? alphaPercent / 100 : 0.15;
+                cell.dataset.heatFg = pickHeatmapForeground(alpha);
+            });
         }
 
         if (typeof Chart !== 'undefined') {
@@ -212,6 +295,7 @@
                 cell.append(monthEl, valueEl);
                 const alpha = 0.08 + (value / maxCount) * 0.92;
                 cell.style.setProperty('--stats-heat-alpha', `${(alpha * 100).toFixed(0)}%`);
+                cell.dataset.heatFg = pickHeatmapForeground(alpha);
 
                 // Improve contrast for low-count months by interpolating the
                 // month label color from a light gray up to the theme text color
@@ -724,6 +808,19 @@
                     els.rangeEl.textContent = error.message;
                 }
             }
+        }
+
+        // The theme switcher only flips [data-theme] on <html>; re-pick the
+        // heatmap cell foregrounds so they keep >= 4.5:1 in the new theme.
+        if (typeof MutationObserver !== 'undefined') {
+            const themeObserver = new MutationObserver(() => {
+                themeColors = readThemeColors();
+                refreshHeatmapCellForegrounds();
+            });
+            themeObserver.observe(document.documentElement, {
+                attributes: true,
+                attributeFilter: ['data-theme']
+            });
         }
 
         loadStats();

@@ -123,7 +123,10 @@
     &.is-active {
         background: color-mix(in srgb, var(--accent-color) 22%, transparent);
         border-color: color-mix(in srgb, var(--accent-color) 75%, transparent);
-        color: var(--background-color);
+        // WCAG AA (>= 4.5:1) on the accent-tinted background: some themes
+        // (e.g. solarized-dark, one-dark) have mid-luminance text colors that
+        // fall below 4.5:1 here, so lighten the label towards white.
+        color: color-mix(in srgb, var(--text-color) 75%, #ffffff);
     }
 
     &:focus-visible {
