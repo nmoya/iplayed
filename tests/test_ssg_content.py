@@ -171,7 +171,9 @@ class TestFrontmatterContract:
         frontmatter = read_frontmatter(game_content_dir / f"{slug}.md")
         for key in ("title", "date", "updated"):
             assert key in frontmatter, f"{slug}.md: frontmatter missing {key!r}"
-            assert isinstance(frontmatter[key], str) and frontmatter[key], f"{slug}.md: {key!r} must be a non-empty string"
+            assert (
+                isinstance(frontmatter[key], str) and frontmatter[key]
+            ), f"{slug}.md: {key!r} must be a non-empty string"
         # date and updated must be ISO calendar dates (Zola parses them as dates)
         datetime.strptime(frontmatter["date"], "%Y-%m-%d")
         datetime.strptime(frontmatter["updated"], "%Y-%m-%d")
@@ -180,9 +182,9 @@ class TestFrontmatterContract:
         frontmatter = read_frontmatter(game_content_dir / f"{slug}.md")
         assert "taxonomies" in frontmatter, f"{slug}.md: frontmatter missing 'taxonomies'"
         taxonomies = frontmatter["taxonomies"]
-        assert set(taxonomies) == TAXONOMY_NAMES, (
-            f"{slug}.md: taxonomies must be exactly {sorted(TAXONOMY_NAMES)}, got {sorted(taxonomies)}"
-        )
+        assert (
+            set(taxonomies) == TAXONOMY_NAMES
+        ), f"{slug}.md: taxonomies must be exactly {sorted(TAXONOMY_NAMES)}, got {sorted(taxonomies)}"
         for name, values in taxonomies.items():
             assert isinstance(values, list), f"{slug}.md: taxonomies.{name} must be a list"
             assert all(isinstance(v, str) for v in values), f"{slug}.md: taxonomies.{name} must be a list of strings"
@@ -196,11 +198,23 @@ class TestFrontmatterContract:
         # type contract for the keys game.html / games_list.html render
         for key in ("all_achievements_unlocked", "backseat_gaming"):
             assert isinstance(extra[key], bool), f"{slug}.md: extra.{key} must be a boolean"
-        for key in ("subtitle", "playtime", "completed_at", "url_cover_small", "url_cover_big", "comments", "blurb", "blurb_author"):
+        for key in (
+            "subtitle",
+            "playtime",
+            "completed_at",
+            "url_cover_small",
+            "url_cover_big",
+            "comments",
+            "blurb",
+            "blurb_author",
+        ):
             assert isinstance(extra[key], str), f"{slug}.md: extra.{key} must be a string"
         assert isinstance(extra["additional_content"], list), f"{slug}.md: extra.additional_content must be a list"
         for addon in extra["additional_content"]:
-            assert set(addon) == {"name", "completed"}, f"{slug}.md: extra.additional_content entries need name/completed"
+            assert set(addon) == {
+                "name",
+                "completed",
+            }, f"{slug}.md: extra.additional_content entries need name/completed"
             assert isinstance(addon["name"], str) and isinstance(addon["completed"], bool)
 
 
@@ -223,13 +237,17 @@ class TestCompletionsCorrespondence:
         assert frontmatter["extra"]["completed_at"] == expected_date
 
         expected_platforms = [p["name"].lower() for p in completion["played_platforms"]]
-        assert frontmatter["taxonomies"]["platforms"] == expected_platforms, (
-            f"{slug}.md: taxonomies.platforms != lowercased played platform names {expected_platforms}"
-        )
+        assert (
+            frontmatter["taxonomies"]["platforms"] == expected_platforms
+        ), f"{slug}.md: taxonomies.platforms != lowercased played platform names {expected_platforms}"
         expected_genres = [g["name"].lower() for g in game["genres"]]
-        assert frontmatter["taxonomies"]["genres"] == expected_genres, f"{slug}.md: taxonomies.genres != lowercased game genres"
+        assert (
+            frontmatter["taxonomies"]["genres"] == expected_genres
+        ), f"{slug}.md: taxonomies.genres != lowercased game genres"
         expected_rating = [str(float(completion["rating"]))] if completion["rating"] else []
-        assert frontmatter["taxonomies"]["rating"] == expected_rating, f"{slug}.md: taxonomies.rating != completion rating"
+        assert (
+            frontmatter["taxonomies"]["rating"] == expected_rating
+        ), f"{slug}.md: taxonomies.rating != completion rating"
 
     def test_content_files_match_completions_one_to_one(self, game_content_files, completions):
         expected_names = {f"{entry['game']['slug']}.md" for entry in completions}
@@ -251,7 +269,9 @@ class TestConfigToml:
         taxonomies = config["taxonomies"]
         assert isinstance(taxonomies, list) and taxonomies, "config.toml taxonomies must be a non-empty list"
         names = {t["name"] for t in taxonomies}
-        assert names == TAXONOMY_NAMES, f"config.toml taxonomy names must be exactly {sorted(TAXONOMY_NAMES)}, got {sorted(names)}"
+        assert (
+            names == TAXONOMY_NAMES
+        ), f"config.toml taxonomy names must be exactly {sorted(TAXONOMY_NAMES)}, got {sorted(names)}"
 
     def test_frontmatter_taxonomies_match_config(self, game_content_files):
         config = tomllib.loads(CONFIG_TOML.read_text(encoding="utf-8"))
@@ -260,9 +280,9 @@ class TestConfigToml:
         for path in game_content_files:
             used |= set(read_frontmatter(path)["taxonomies"])
         assert used == TAXONOMY_NAMES, f"generated frontmatter uses taxonomies {sorted(used)}"
-        assert used == configured, (
-            f"frontmatter taxonomies {sorted(used)} do not match config.toml taxonomies {sorted(configured)}"
-        )
+        assert (
+            used == configured
+        ), f"frontmatter taxonomies {sorted(used)} do not match config.toml taxonomies {sorted(configured)}"
 
 
 class TestTemplatesContract:
@@ -285,13 +305,15 @@ class TestTemplatesContract:
             kinds |= set(re.findall(r'kind\s*=\s*"(\w+)"', text))
             kinds |= set(re.findall(r"page\.taxonomies\.(\w+)", text))
         assert kinds, "game templates should reference taxonomy kinds"
-        assert kinds <= TAXONOMY_NAMES, f"game templates use taxonomy kinds not declared in config.toml: {sorted(kinds - TAXONOMY_NAMES)}"
+        assert (
+            kinds <= TAXONOMY_NAMES
+        ), f"game templates use taxonomy kinds not declared in config.toml: {sorted(kinds - TAXONOMY_NAMES)}"
 
     def test_index_template_loads_completions_json_from_static(self):
         index_html = (TEMPLATES_DIR / "index.html").read_text(encoding="utf-8")
-        assert 'get_url(path="completions.json")' in index_html, (
-            "index.html must load completions.json from the site root (iplayed_ssg/static)"
-        )
+        assert (
+            'get_url(path="completions.json")' in index_html
+        ), "index.html must load completions.json from the site root (iplayed_ssg/static)"
 
     def test_static_completions_json_copy_matches_cli_data(self):
         """The dashboard copy served by the site must be the CLI data verbatim."""
@@ -342,9 +364,9 @@ class TestGeneratorParity:
 
         for path in game_pages(game_content_dir):
             assert path.name in regenerated, f"{path.name} was not regenerated"
-            assert regenerated[path.name].read_bytes() == path.read_bytes(), (
-                f"{path.name}: regenerated content differs from the file in {game_content_dir}"
-            )
+            assert (
+                regenerated[path.name].read_bytes() == path.read_bytes()
+            ), f"{path.name}: regenerated content differs from the file in {game_content_dir}"
 
     def test_regeneration_is_deterministic(self, tmp_path, generated_games_dir):
         """Two generator runs on the same input produce identical bytes."""
