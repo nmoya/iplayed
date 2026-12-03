@@ -122,8 +122,12 @@
         </article>
     </div>
 </section>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.js"
-    integrity="sha384-MH1axGwz/uQzfIcjFdjEfsM0xlf5mmWfAwwggaOh5IPFvgKFGbJ2PZ4VBbgSYBQN"
+{#- Chart.js v4.6.2 UMD build, self-hosted from static/js/chart.umd.min.js
+    (pinned: sha384 recorded in static/js/chart.umd.min.js.sha384, license in
+    static/js/chart.umd.min.js.LICENSE.md). Served same-origin, so no CDN host
+    is needed in the CSP script-src. -#}
+<script src="{{ assets::asset_url(path="js/chart.umd.min.js", cachebust=true) }}"
+    integrity="sha384-wFIO1nJgUOP2XDesMi2Xqyej8+jLnzOfBrJbdvz7Pp+UI88xOiL08fKFupi2KqR0"
     crossorigin="anonymous" defer></script>
 <script src="{{ assets::asset_url(path="js/stats-dashboard.js", cachebust=true) }}" defer></script>
 {%- endblock -%}

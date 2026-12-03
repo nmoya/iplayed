@@ -16,8 +16,9 @@ These tests lock the hardening in place:
   URLs,
 - no inline ``style=""`` attributes remain in the templates (dynamic widths use
   ``--<percent>`` modifier classes defined in the Sass),
-- the CDN Chart.js script (kept while the site still loads it from jsDelivr) is
-  pinned with a subresource integrity hash.
+- Chart.js is self-hosted from ``static/js/chart.umd.min.js`` (sha384 SRI pin
+  recorded in ``static/js/chart.umd.min.js.sha384``), so no CDN host such as
+  cdn.jsdelivr.net is allowlisted in script-src; see tests/test_chartjs_selfhost.py.
 
 Pure stdlib (``tomllib``, ``re``, ``pathlib``). Run from the repo root::
 

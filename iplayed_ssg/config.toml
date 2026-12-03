@@ -64,8 +64,8 @@ allowed_domains = [
     { directive = "form-action", domains = ["'self'"] },
     { directive = "upgrade-insecure-requests", domains = [] },
     { directive = "connect-src", domains = ["'self'", "cloudflareinsights.com"] },
-    { directive = "script-src-elem", domains = ["'self'", "static.cloudflareinsights.com", "cdn.jsdelivr.net"] },
-    { directive = "script-src", domains = ["'self'", "static.cloudflareinsights.com", "cdn.jsdelivr.net"] },
+    { directive = "script-src-elem", domains = ["'self'", "static.cloudflareinsights.com"] },
+    { directive = "script-src", domains = ["'self'", "static.cloudflareinsights.com"] },
     { directive = "style-src", domains = ["'self'"] },
     { directive = "style-src-elem", domains = ["'self'"] },
     { directive = "img-src", domains = ["'self'", "https://*.githubusercontent.com", "https://images.igdb.com"] }
