@@ -108,7 +108,7 @@
         <section class="critic-quote" aria-label="Critic quote">
             <blockquote class="critic-quote__text">
                 {{ page.extra.blurb | markdown(inline=true) | safe }}
-                <footer class="critic-quote__author">— <cite>{{ page.extra.blurb_author }}</cite></footer>
+                <div class="critic-quote__author">— <cite>{{ page.extra.blurb_author }}</cite></div>
             </blockquote>
         </section>
         {%- endif -%}
