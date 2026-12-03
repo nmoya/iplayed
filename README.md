@@ -139,3 +139,25 @@ index permalinks.
 without `trailing_slash`, and (after `zola build`) no generated `href`, canonical,
 `og:url`, sitemap `<loc>`, or search-index permalink points at a non-slash URL.
 
+## Percent-encoded sitemap URLs
+
+`sitemap.xml` is rendered by the custom `iplayed_ssg/templates/sitemap.xml`, which
+overrides Zola's built-in sitemap template (that one emits permalinks verbatim).
+The custom template splits each entry's permalink into the canonical origin
+(`get_url(path="")` → `base_url`) and its path, and percent-encodes the path with
+Tera's `urlencode` filter before rendering `<loc>`. This matters because taxonomy
+terms keep spaces in their page paths — the `flags` taxonomy uses
+`slugify = "safe"`, so the term "all achievements unlocked" is generated at
+`/flags/all achievements unlocked/` — and a raw space is not allowed in a sitemap
+`<loc>` URL (sitemaps.org protocol / RFC 3986). The sitemap therefore lists it as
+`https://iplayed.nikolasmoya.com/flags/all%20achievements%20unlocked/`, and the
+encoded URL serves the same generated page
+(`public/flags/all achievements unlocked/index.html`).
+
+`tests/test_sitemap_encoding.py` locks this contract: it regenerates the site in a
+throwaway copy of `iplayed_ssg` (game markdown generated from a flagged completion
+via `completions_to_markdown`, then `zola build`) and asserts that the sitemap
+parses as valid XML, that every `<loc>` contains only URL-legal, percent-encoded
+characters (no raw spaces), and that every `<loc>` percent-decodes to a page that
+was actually generated in `public/`.
+

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+{#- Custom sitemap template overriding Zola's built-in `__zola_builtins/sitemap.xml`.
+
+    The built-in template renders `<loc>{{ sitemap_entry.permalink | escape_xml | safe }}</loc>`
+    verbatim, so taxonomy terms whose slug keeps spaces (e.g. the `flags` term
+    "all achievements unlocked", slugified with `slugify = "safe"`) end up as
+    `<loc>https://iplayed.nikolasmoya.com/flags/all achievements unlocked/</loc>` —
+    a raw space is not allowed in a sitemap `<loc>` URL (sitemaps.org protocol /
+    RFC 3986), so crawlers may reject or misparse the entry.
+
+    Here each permalink is split into the site origin (`get_url(path="")` →
+    `base_url`) and its path, and only the path is percent-encoded with Tera's
+    `urlencode` filter (Python-style `quote(safe="/")`: every byte outside
+    `A-Za-z0-9-._~/` becomes `%XX`, so spaces become `%20`). The encoded URL
+    still resolves to the same generated page, e.g.
+    `/flags/all%20achievements%20unlocked/` serves
+    `public/flags/all achievements unlocked/index.html`.
+-#}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    {%- for sitemap_entry in entries %}
+    {%- set origin = get_url(path="") %}
+    {%- set path = sitemap_entry.permalink | trim_start_matches(pat=origin) | urlencode %}
+    {%- set loc = origin ~ path %}
+    <url>
+        <loc>{{ loc | escape_xml | safe }}</loc>
+        {%- if sitemap_entry.updated %}
+        <lastmod>{{ sitemap_entry.updated }}</lastmod>
+        {%- endif %}
+    </url>
+    {%- endfor %}
+</urlset>
