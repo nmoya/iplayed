@@ -15,9 +15,26 @@
     still resolves to the same generated page, e.g.
     `/flags/all%20achievements%20unlocked/` serves
     `public/flags/all achievements unlocked/index.html`.
+
+    Zola puts every taxonomy's list page (e.g. `/flags/`) into `entries` even
+    when the taxonomy has no terms, but in that case it does not render the
+    page at all — a `<loc>` for it would point at a URL with no page under
+    `public/`. Taxonomies with no terms (the taxonomy list is read from
+    `config.toml` via `load_data` and each one is inspected with
+    `get_taxonomy(kind=...).items`) are therefore skipped, so every `<loc>`
+    resolves to a page that was actually generated.
 -#}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    {%- set site_config = load_data(path="config.toml", format="toml") %}
+    {%- set_global unrendered_taxonomies = [] %}
+    {%- for tax in site_config.taxonomies %}
+    {%- set taxonomy = get_taxonomy(kind=tax.name) %}
+    {%- if taxonomy.items | length == 0 %}
+    {%- set_global unrendered_taxonomies = unrendered_taxonomies | concat(with=[taxonomy.permalink]) %}
+    {%- endif %}
+    {%- endfor %}
     {%- for sitemap_entry in entries %}
+    {%- if sitemap_entry.permalink not in unrendered_taxonomies %}
     {%- set origin = get_url(path="") %}
     {%- set path = sitemap_entry.permalink | trim_start_matches(pat=origin) | urlencode %}
     {%- set loc = origin ~ path %}
@@ -27,5 +44,6 @@
         <lastmod>{{ sitemap_entry.updated }}</lastmod>
         {%- endif %}
     </url>
+    {%- endif %}
     {%- endfor %}
 </urlset>
