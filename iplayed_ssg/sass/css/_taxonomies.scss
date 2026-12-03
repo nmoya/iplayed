@@ -65,6 +65,10 @@
 
 .taxonomy-card__name {
     font-weight: 600;
+    // Taxonomy names are stored lowercase in the frontmatter
+    // (completions_to_markdown lowercases them); render them in title case
+    // so the cards match the game-page meta chips (.terminal-chip).
+    text-transform: capitalize;
 }
 
 .taxonomy-card__count {
@@ -76,4 +80,10 @@
 .taxonomy-empty {
     font-style: italic;
     color: color-mix(in srgb, var(--text-color) 70%, transparent);
+}
+
+// Term pages head themselves with the raw (lowercase) term name, e.g.
+// "Platform: pc (microsoft windows)"; title-case it like the list cards.
+.taxonomy-term__title {
+    text-transform: capitalize;
 }

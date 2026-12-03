@@ -31,7 +31,7 @@
 {%- set singular_name = taxonomy.name | trim_end_matches(pat="s") -%}
 {%- endif -%}
 <header class="content">
-    <h1>{{ singular_name | title }}: {{ term.name }}</h1>
+    <h1 class="taxonomy-term__title">{{ singular_name | title }}: {{ term.name }}</h1>
 </header>
 
 {%- set enable_search = false -%}

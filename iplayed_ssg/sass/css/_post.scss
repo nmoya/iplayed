@@ -469,7 +469,10 @@ ul.post-meta {
     border-radius: 2px;
     color: var(--accent-color);
     text-decoration: none;
-    text-transform: uppercase;
+    // Platform/genre names are stored lowercase in the frontmatter; render
+    // them in title case so game pages match the taxonomy list cards
+    // (.taxonomy-card__name) instead of uppercasing them.
+    text-transform: capitalize;
     font-size: 0.85rem;
     background: color-mix(in srgb, var(--background-color) 65%, transparent);
 
