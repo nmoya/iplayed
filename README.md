@@ -58,14 +58,18 @@ The CLI requires all four `.env` variables, even for screens that do not make an
 
 ## Build the site
 
-Generate Markdown from the completion data and copy the data used by the site's dashboard:
+Generate Markdown from the completion data and write the trimmed data the site's dashboard fetches:
 
 ```sh
 uv run python iplayed_cli/completions_to_markdown.py \
   --completions ./iplayed_cli/data/completions.json \
   --target-dir ./iplayed_ssg/content/games
-cp ./iplayed_cli/data/completions.json ./iplayed_ssg/static/completions.json
+uv run python iplayed_cli/public_completions.py \
+  --completions ./iplayed_cli/data/completions.json \
+  --output ./iplayed_ssg/static/completions.json
 ```
+
+`iplayed_cli/data/completions.json` is the full-fidelity store (complete IGDB records) and stays private to the CLI. `public_completions.py` projects it down to the few fields `templates/index.html` + `static/js/stats-dashboard.js` render per game (slug, name, cover, completion date, hours, rating, played platforms, genres, flags, blurb/author) before anything is copied into `iplayed_ssg/static/`.
 
 Serve the site locally:
 
@@ -79,7 +83,7 @@ Create a production build in `iplayed_ssg/public`:
 zola --root iplayed_ssg build
 ```
 
-The generated game Markdown, copied completion data, and Zola output are ignored by Git. The GitHub Actions workflow runs the same generation and build steps on pushes to `main`.
+The generated game Markdown, the published completion data, and Zola output are ignored by Git. The GitHub Actions workflow runs the same generation and build steps on pushes to `main`.
 
 ## Canonical host
 

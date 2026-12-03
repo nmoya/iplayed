@@ -1,6 +1,5 @@
 import json
 import os
-import shutil
 from typing import Callable
 
 import config
@@ -8,6 +7,7 @@ import utils
 from completions_to_markdown import completion_to_markdown, markdown_filename
 from data_schema import DataEntry
 from igdb import get_igdb_game_by_id
+from public_completions import dump_public_completions
 from utils import read_and_validate_json, to_naive_datetime
 
 
@@ -71,9 +71,17 @@ class CompletionsDatabase:
         return self.completions
 
     def sync_ssg_completions_file(self) -> None:
+        """Write the trimmed public projection to the site's static dir.
+
+        The full-fidelity completions.json stays at
+        ``iplayed_cli/data/completions.json``; only the fields the dashboard
+        renders are published (see public_completions.py).
+        """
         static_directory = os.path.join(config.SSG_DIRECTORY, "static")
         os.makedirs(static_directory, exist_ok=True)
-        shutil.copyfile(self.completions_filepath, os.path.join(static_directory, "completions.json"))
+        with open(os.path.join(static_directory, "completions.json"), "w", encoding="utf-8") as f:
+            f.write(dump_public_completions(self.completions))
+            f.write("\n")
 
     def commit(self) -> None:
         by_completion_date = sorted(

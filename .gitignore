@@ -390,5 +390,5 @@ $RECYCLE.BIN/
 iplayed_ssg/content/games/*
 !iplayed_ssg/content/games/_index.md
 
-# Generated stats data copied from iplayed_cli/data/completions.json
+# Trimmed dashboard projection generated from iplayed_cli/data/completions.json
 iplayed_ssg/static/completions.json

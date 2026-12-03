@@ -9,6 +9,7 @@ import pytest
 
 import config
 import file_persistence
+import public_completions
 from data_schema import BaseIGDBGame, DataEntry
 
 
@@ -211,7 +212,24 @@ class TestCommit:
         assert file_persistence.has_pending_deploy() is True
         synced = static_dir / "completions.json"
         assert synced.is_file()
-        assert synced.read_text(encoding="utf-8") == Path(completions_db.completions_filepath).read_text(encoding="utf-8")
+        # the synced file is the trimmed public projection, not the full-fidelity store
+        assert synced.read_text(encoding="utf-8") == public_completions.dump_public_completions(
+            completions_db.completions
+        ) + "\n"
+        projected = json.loads(synced.read_text(encoding="utf-8"))
+        assert projected == public_completions.project_completions(completions_db.completions)
+        assert set(projected[0]["game"]) == {"slug", "name", "cover", "genres"}
+        assert set(projected[0]["completion"]) == {
+            "completed_at",
+            "hours_played",
+            "rating",
+            "played_platforms",
+            "all_achievements_unlocked",
+            "backseat_gaming",
+            "blurb",
+            "blurb_author",
+        }
+        assert synced.read_text(encoding="utf-8") != Path(completions_db.completions_filepath).read_text(encoding="utf-8")
 
 
 class TestGenerateMarkdownFiles:
@@ -234,7 +252,12 @@ class TestGenerateMarkdownFiles:
         assert 'title = "Second Game"' in (content_dir / "second-game.md").read_text(encoding="utf-8")
 
         synced = Path(config.SSG_DIRECTORY) / "static" / "completions.json"
-        assert synced.read_text(encoding="utf-8") == Path(completions_db.completions_filepath).read_text(encoding="utf-8")
+        assert synced.read_text(encoding="utf-8") == public_completions.dump_public_completions(
+            completions_db.completions
+        ) + "\n"
+        assert json.loads(synced.read_text(encoding="utf-8")) == public_completions.project_completions(
+            completions_db.completions
+        )
 
         assert calls == [(0, 2, "First Game"), (1, 2, "Second Game"), (2, 2, "")]
 

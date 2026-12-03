@@ -32,6 +32,9 @@ from pathlib import Path
 import pytest
 
 import completions_to_markdown as ctm
+import public_completions
+from data_schema import DataEntry
+from utils import read_and_validate_json
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SSG_DIR = REPO_ROOT / "iplayed_ssg"
@@ -315,16 +318,23 @@ class TestTemplatesContract:
             'get_url(path="completions.json")' in index_html
         ), "index.html must load completions.json from the site root (iplayed_ssg/static)"
 
-    def test_static_completions_json_copy_matches_cli_data(self):
-        """The dashboard copy served by the site must be the CLI data verbatim."""
+    def test_static_completions_json_copy_is_the_trimmed_projection(self):
+        """The dashboard copy served by the site must be the trimmed projection
+        of the CLI data (public_completions.py), never the full IGDB records."""
         static_copy = STATIC_DIR / "completions.json"
+        source_entries = read_and_validate_json(str(COMPLETIONS_JSON), DataEntry)
+        expected = public_completions.dump_public_completions(source_entries) + "\n"
         if static_copy.exists():
-            assert static_copy.read_bytes() == COMPLETIONS_JSON.read_bytes(), (
-                "iplayed_ssg/static/completions.json differs from iplayed_cli/data/completions.json "
-                "(re-copy it with: cp iplayed_cli/data/completions.json iplayed_ssg/static/completions.json)"
+            assert static_copy.read_text(encoding="utf-8") == expected, (
+                "iplayed_ssg/static/completions.json differs from the trimmed projection of "
+                "iplayed_cli/data/completions.json (regenerate it with: uv run python "
+                "iplayed_cli/public_completions.py)"
             )
+            blob = static_copy.read_text(encoding="utf-8")
+            for private_key in ("keywords", "artworks", "summary", "releases", '"platforms"'):
+                assert private_key not in blob, f"static completions.json still embeds private field {private_key!r}"
         else:
-            # Not generated in this checkout; the source of the copy must exist and be valid.
+            # Not generated in this checkout; the source of the projection must exist and be valid.
             assert COMPLETIONS_JSON.exists()
             json.loads(COMPLETIONS_JSON.read_text(encoding="utf-8"))
 

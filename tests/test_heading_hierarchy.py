@@ -37,6 +37,7 @@ from pathlib import Path
 import pytest
 
 import completions_to_markdown as ctm
+import public_completions as pc
 from data_schema import BaseIGDBGame, BaseIGDBNamedEntity, BaseIGDBReference, DataEntry, PersonalCompletion
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -158,9 +159,9 @@ def built_site(tmp_path_factory) -> Path:
     ctm.generate_markdown_files(str(completions_path), str(games_dir))
     assert len(list(games_dir.glob("*.md"))) == 3, "expected _index.md plus the two generated games"
 
-    # The documented build step also copies completions.json into static/,
-    # which templates/index.html loads via get_url(path="completions.json").
-    shutil.copy(completions_path, site_dir / "static" / "completions.json")
+    # The documented build step also writes the trimmed completions.json into
+    # static/, which templates/index.html loads via get_url(path="completions.json").
+    pc.write_public_completions(str(completions_path), str(site_dir / "static" / "completions.json"))
 
     _zola_build(site_dir)
     return site_dir
