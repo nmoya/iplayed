@@ -50,6 +50,7 @@ main_menu = [
     { name = "Games", url = "games", trailing_slash = true },
     { name = "Platforms", url = "platforms", trailing_slash = true },
     { name = "Genres", url = "genres", trailing_slash = true },
+    { name = "Flags", url = "flags", trailing_slash = true },
 ]
 
 socials = [

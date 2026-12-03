@@ -22,8 +22,16 @@
 
 {%- block main -%}
 {%- set games = paginator.pages | default(value=term.pages) -%}
+{#- The term page heads a single category, so the h1 uses the singular of the
+    taxonomy name ("Flag: all achievements unlocked", "Platform: ..."), not the
+    plural list-page name. -#}
+{%- if taxonomy.name is ending_with("ies") -%}
+{%- set singular_name = taxonomy.name | replace(from="ies", to="y") -%}
+{%- else -%}
+{%- set singular_name = taxonomy.name | trim_end_matches(pat="s") -%}
+{%- endif -%}
 <header class="content">
-    <h1>{{ taxonomy.name | title }}: {{ term.name }}</h1>
+    <h1>{{ singular_name | title }}: {{ term.name }}</h1>
 </header>
 
 {%- set enable_search = false -%}
