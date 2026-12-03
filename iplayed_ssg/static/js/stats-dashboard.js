@@ -810,19 +810,9 @@
             }
         }
 
-        // The theme switcher only flips [data-theme] on <html>; re-pick the
-        // heatmap cell foregrounds so they keep >= 4.5:1 in the new theme.
-        if (typeof MutationObserver !== 'undefined') {
-            const themeObserver = new MutationObserver(() => {
-                themeColors = readThemeColors();
-                refreshHeatmapCellForegrounds();
-            });
-            themeObserver.observe(document.documentElement, {
-                attributes: true,
-                attributeFilter: ['data-theme']
-            });
-        }
-
+        // The site ships a single always-dark theme (no runtime switching),
+        // so the heatmap cell foregrounds are picked once from the :root
+        // palette at load time.
         loadStats();
     }
 
