@@ -63,7 +63,7 @@ describe('frame-bust.js', () => {
   it('does nothing when the page is the top-level window', () => {
     // Simulate "not framed" by making window.top === window.self (the same
     // object), so any breakout attempt would hit this fake location.
-    const fakeSelf = { location: { href: 'https://nikolasmoya.com/iplayed/games/', replace: vi.fn() } };
+    const fakeSelf = { location: { href: 'https://iplayed.nikolasmoya.com/games/', replace: vi.fn() } };
     setTop(fakeSelf);
     setSelf(fakeSelf);
     runScript('frame-bust.js');

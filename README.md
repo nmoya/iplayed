@@ -80,3 +80,31 @@ zola --root iplayed_ssg build
 ```
 
 The generated game Markdown, copied completion data, and Zola output are ignored by Git. The GitHub Actions workflow runs the same generation and build steps on pushes to `main`.
+
+## Canonical host
+
+The site has exactly one canonical host: **`https://iplayed.nikolasmoya.com`** — the
+subdomain pinned by the `CNAME` file at the repository root and by
+`iplayed_ssg/static/CNAME` (which the deploy copies into the `gh-pages` branch, so
+GitHub Pages serves the site on that subdomain).
+
+`base_url` in `iplayed_ssg/config.toml` is set to that host, and every absolute URL the
+build emits derives from it: the nav menu and game links (`get_url()` / `permalink`),
+`<link rel="canonical">`, `og:url`, the `<loc>` values in `sitemap.xml`, the permalinks
+in the search index, and the `Sitemap:` line of the generated `robots.txt`. Static
+assets and the dashboard's data URLs stay root-relative, so they always load from
+whichever origin serves the page. There is therefore no mixed-host output: links,
+canonical, `og:url`, sitemap and robots all name the same host.
+
+The apex path `https://nikolasmoya.com/iplayed/` is **non-canonical**. GitHub Pages
+cannot issue a redirect for it from this repository (the apex site is served from a
+separate repository), so the redirect is configured where that host is served: the apex
+site (or the DNS/CDN in front of it) should answer `https://nikolasmoya.com/iplayed/…`
+with a permanent `301` redirect to `https://iplayed.nikolasmoya.com/…`. Because
+canonical, `og:url`, sitemap and robots point only at the subdomain, search engines
+consolidate all indexing and ranking signals on the canonical host.
+
+`tests/test_canonical_host.py` locks this contract: `base_url` must equal the host in
+the `CNAME` files, no template or content file may hardcode either host, and (after
+`zola build`) the generated `public/` output must contain no URL on any other
+`nikolasmoya.com` host.
