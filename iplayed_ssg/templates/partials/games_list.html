@@ -66,9 +66,9 @@
             {%- endif -%}
             <article class="post game-entry__content">
                 <div class="game-entry__header">
-                    <h2 class="post-title">
+                    <h3 class="post-title">
                         <a href="{{ page.permalink | safe }}">{{ page.title }}</a>
-                    </h2>
+                    </h3>
                     {% if all_achievements_unlocked or backseat_mode or has_blurb %}
                     <div class="game-entry__flags" aria-label="Game tags">
                         {% if all_achievements_unlocked %}

@@ -27,6 +27,9 @@
 {%- if games_base_url is not starting_with("/") -%}
 {%- set games_base_url = "/" ~ games_base_url -%}
 {%- endif -%}
+<header class="content">
+    <h1>{{ config.title }}</h1>
+</header>
 <section class="stats content" data-stats-root data-completions-url="{{ completions_url | safe }}"
     data-games-base-url="{{ games_base_url | safe }}">
     {% if section.content %}

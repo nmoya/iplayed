@@ -29,16 +29,16 @@ function fixture() {
   </section>
   <div class="games-listing" data-games-list>
     <div class="game-card" data-game-card data-search-text="celeste pc platformer" data-rating="9">
-      <h2><a href="/games/celeste/">Celeste</a></h2>
+      <h3><a href="/games/celeste/">Celeste</a></h3>
     </div>
     <div class="game-card" data-game-card data-search-text="hollow knight metroidvania" data-rating="10">
-      <h2><a href="/games/hollow-knight/">Hollow Knight</a></h2>
+      <h3><a href="/games/hollow-knight/">Hollow Knight</a></h3>
     </div>
     <div class="game-card" data-game-card data-rating="">
-      <h2><a href="/games/zelda/">The Legend of Zelda: Tears of the Kingdom</a></h2>
+      <h3><a href="/games/zelda/">The Legend of Zelda: Tears of the Kingdom</a></h3>
     </div>
     <div class="game-card" data-game-card data-search-text="super mario odyssey platformer" data-rating="7">
-      <h2><a href="/games/mario-odyssey/">Super Mario Odyssey</a></h2>
+      <h3><a href="/games/mario-odyssey/">Super Mario Odyssey</a></h3>
     </div>
   </div>`;
 }
