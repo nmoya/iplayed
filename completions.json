@@ -1,6 +1,41 @@
 [
   {
     "game": {
+      "slug": "metro-last-light-redux",
+      "name": "Metro: Last Light Redux",
+      "cover": {
+        "image_id": "coar10",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coar10.jpg"
+      },
+      "genres": [
+        {
+          "name": "Shooter"
+        },
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Adventure"
+        }
+      ]
+    },
+    "completion": {
+      "completed_at": "2026-12-10T00:00:00",
+      "hours_played": 10.6,
+      "rating": 6.0,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "backseat_gaming": false,
+      "blurb": "The end game is great, the problem is that you need to play the entire game to get there.",
+      "blurb_author": "N. Moya"
+    }
+  },
+  {
+    "game": {
       "slug": "planet-of-lana",
       "name": "Planet of Lana",
       "cover": {
