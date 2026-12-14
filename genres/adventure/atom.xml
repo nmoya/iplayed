@@ -350,6 +350,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Marvel Rivals</title>
+        <published>2026-02-04T00:00:00+00:00</published>
+        <updated>2026-02-04T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/marvel-rivals/"/>
+        <id>https://iplayed.nikolasmoya.com/games/marvel-rivals/</id>
+        
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/marvel-rivals/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Streets of Rage 4</title>
         <published>2026-01-24T00:00:00+00:00</published>
         <updated>2026-01-24T00:00:00+00:00</updated>
@@ -936,6 +955,25 @@
         <id>https://iplayed.nikolasmoya.com/games/vampire-survivors/</id>
         
         <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/vampire-survivors/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Baldur&#x27;s Gate III</title>
+        <published>2023-10-16T00:00:00+00:00</published>
+        <updated>2023-10-16T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/baldurs-gate-iii/"/>
+        <id>https://iplayed.nikolasmoya.com/games/baldurs-gate-iii/</id>
+        
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/baldurs-gate-iii/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -1661,6 +1699,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>The Witness</title>
+        <published>2020-07-18T00:00:00+00:00</published>
+        <updated>2020-07-18T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/the-witness/"/>
+        <id>https://iplayed.nikolasmoya.com/games/the-witness/</id>
+        
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/the-witness/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>The Room</title>
         <published>2020-05-24T00:00:00+00:00</published>
         <updated>2020-05-24T00:00:00+00:00</updated>
@@ -2057,25 +2114,6 @@
         <id>https://iplayed.nikolasmoya.com/games/red-dead-redemption-2/</id>
         
         <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/red-dead-redemption-2/"></content>
-        
-    </entry>
-    <entry xml:lang="en">
-        <title>The Witness</title>
-        <published>2018-12-28T00:00:00+00:00</published>
-        <updated>2018-12-28T00:00:00+00:00</updated>
-        
-        <author>
-          <name>
-            
-              Nikolas Moya
-            
-          </name>
-        </author>
-        
-        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/the-witness/"/>
-        <id>https://iplayed.nikolasmoya.com/games/the-witness/</id>
-        
-        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/the-witness/"></content>
         
     </entry>
     <entry xml:lang="en">

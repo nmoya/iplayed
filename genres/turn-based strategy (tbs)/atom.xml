@@ -27,6 +27,44 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Clair Obscur: Expedition 33</title>
+        <published>2025-08-02T00:00:00+00:00</published>
+        <updated>2025-08-02T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/clair-obscur-expedition-33/"/>
+        <id>https://iplayed.nikolasmoya.com/games/clair-obscur-expedition-33/</id>
+        
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/clair-obscur-expedition-33/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Sea of Stars</title>
+        <published>2025-01-18T00:00:00+00:00</published>
+        <updated>2025-01-18T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/sea-of-stars/"/>
+        <id>https://iplayed.nikolasmoya.com/games/sea-of-stars/</id>
+        
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/sea-of-stars/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Evoland</title>
         <published>2024-10-22T00:00:00+00:00</published>
         <updated>2024-10-22T00:00:00+00:00</updated>
@@ -195,6 +233,25 @@
         <id>https://iplayed.nikolasmoya.com/games/worms-3d/</id>
         
         <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/worms-3d/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Dungeon Crawl Stone Soup</title>
+        <published>2021-08-09T00:00:00+00:00</published>
+        <updated>2021-08-09T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/dungeon-crawl-stone-soup/"/>
+        <id>https://iplayed.nikolasmoya.com/games/dungeon-crawl-stone-soup/</id>
+        
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/dungeon-crawl-stone-soup/"></content>
         
     </entry>
     <entry xml:lang="en">

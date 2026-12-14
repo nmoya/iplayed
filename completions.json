@@ -783,8 +783,8 @@
       "slug": "rv-there-yet--1",
       "name": "RV There Yet?",
       "cover": {
-        "image_id": "coapnc",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coapnc.jpg"
+        "image_id": "cocvke",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvke.jpg"
       },
       "genres": [
         {
@@ -885,12 +885,24 @@
       "slug": "marvel-rivals",
       "name": "Marvel Rivals",
       "cover": {
-        "image_id": "cocmx1",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocmx1.jpg"
+        "image_id": "codxci",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codxci.jpg"
       },
       "genres": [
         {
           "name": "Shooter"
+        },
+        {
+          "name": "Racing"
+        },
+        {
+          "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Strategy"
+        },
+        {
+          "name": "Adventure"
         }
       ]
     },
@@ -955,8 +967,8 @@
       "slug": "peak--1",
       "name": "Peak",
       "cover": {
-        "image_id": "coat49",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coat49.jpg"
+        "image_id": "cocokj",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocokj.jpg"
       },
       "genres": [
         {
@@ -1242,6 +1254,9 @@
           "name": "Role-playing (RPG)"
         },
         {
+          "name": "Turn-based strategy (TBS)"
+        },
+        {
           "name": "Adventure"
         },
         {
@@ -1403,8 +1418,8 @@
       "slug": "blasphemous",
       "name": "Blasphemous",
       "cover": {
-        "image_id": "cob0xj",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob0xj.jpg"
+        "image_id": "codc10",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codc10.jpg"
       },
       "genres": [
         {
@@ -1561,6 +1576,9 @@
         },
         {
           "name": "Adventure"
+        },
+        {
+          "name": "Indie"
         }
       ]
     },
@@ -1768,6 +1786,9 @@
       "genres": [
         {
           "name": "Role-playing (RPG)"
+        },
+        {
+          "name": "Turn-based strategy (TBS)"
         },
         {
           "name": "Adventure"
@@ -2570,6 +2591,9 @@
         },
         {
           "name": "Turn-based strategy (TBS)"
+        },
+        {
+          "name": "Adventure"
         }
       ]
     },
@@ -2875,6 +2899,9 @@
       },
       "genres": [
         {
+          "name": "Platform"
+        },
+        {
           "name": "Puzzle"
         },
         {
@@ -3043,6 +3070,9 @@
         "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1zsh.jpg"
       },
       "genres": [
+        {
+          "name": "Real Time Strategy (RTS)"
+        },
         {
           "name": "Strategy"
         }
@@ -4147,6 +4177,9 @@
         },
         {
           "name": "Strategy"
+        },
+        {
+          "name": "Turn-based strategy (TBS)"
         }
       ]
     },
@@ -4659,6 +4692,9 @@
       },
       "genres": [
         {
+          "name": "Real Time Strategy (RTS)"
+        },
+        {
           "name": "Simulator"
         },
         {
@@ -4681,6 +4717,41 @@
       "all_achievements_unlocked": false,
       "backseat_gaming": false,
       "blurb": "The factory must grow...",
+      "blurb_author": "N. Moya"
+    }
+  },
+  {
+    "game": {
+      "slug": "the-witness",
+      "name": "The Witness",
+      "cover": {
+        "image_id": "co3hih",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3hih.jpg"
+      },
+      "genres": [
+        {
+          "name": "Puzzle"
+        },
+        {
+          "name": "Adventure"
+        },
+        {
+          "name": "Indie"
+        }
+      ]
+    },
+    "completion": {
+      "completed_at": "2020-07-18T00:00:00",
+      "hours_played": 24.0,
+      "rating": 7.0,
+      "played_platforms": [
+        {
+          "name": "PC (Microsoft Windows)"
+        }
+      ],
+      "all_achievements_unlocked": false,
+      "backseat_gaming": true,
+      "blurb": "Puzzles solved using the power of friendship!",
       "blurb_author": "N. Moya"
     }
   },
@@ -5048,8 +5119,8 @@
       "slug": "death-stranding",
       "name": "Death Stranding",
       "cover": {
-        "image_id": "cobksf",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobksf.jpg"
+        "image_id": "cocsvh",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsvh.jpg"
       },
       "genres": [
         {
@@ -5223,8 +5294,8 @@
       "slug": "children-of-morta",
       "name": "Children of Morta",
       "cover": {
-        "image_id": "co2iw2",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2iw2.jpg"
+        "image_id": "cocsbm",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocsbm.jpg"
       },
       "genres": [
         {
@@ -5258,8 +5329,8 @@
       "slug": "detroit-become-human--1",
       "name": "Detroit: Become Human",
       "cover": {
-        "image_id": "co6mzf",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6mzf.jpg"
+        "image_id": "cocot9",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocot9.jpg"
       },
       "genres": [
         {
@@ -5662,41 +5733,6 @@
   },
   {
     "game": {
-      "slug": "the-witness",
-      "name": "The Witness",
-      "cover": {
-        "image_id": "co3hih",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3hih.jpg"
-      },
-      "genres": [
-        {
-          "name": "Puzzle"
-        },
-        {
-          "name": "Adventure"
-        },
-        {
-          "name": "Indie"
-        }
-      ]
-    },
-    "completion": {
-      "completed_at": "2018-12-28T00:00:00",
-      "hours_played": 24.0,
-      "rating": 7.0,
-      "played_platforms": [
-        {
-          "name": "PC (Microsoft Windows)"
-        }
-      ],
-      "all_achievements_unlocked": false,
-      "backseat_gaming": true,
-      "blurb": "Puzzles solved using the power of friendship!",
-      "blurb_author": "N. Moya"
-    }
-  },
-  {
-    "game": {
       "slug": "forza-horizon-4",
       "name": "Forza Horizon 4",
       "cover": {
@@ -5800,7 +5836,7 @@
   {
     "game": {
       "slug": "nier-automata",
-      "name": "NieR: Automata",
+      "name": "NieR:Automata",
       "cover": {
         "image_id": "co5pcj",
         "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5pcj.jpg"
@@ -6424,8 +6460,8 @@
       "slug": "rocket-league",
       "name": "Rocket League",
       "cover": {
-        "image_id": "cocdio",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocdio.jpg"
+        "image_id": "cocyri",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocyri.jpg"
       },
       "genres": [
         {
@@ -6730,8 +6766,8 @@
       "slug": "we-were-here",
       "name": "We Were Here",
       "cover": {
-        "image_id": "co1odo",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1odo.jpg"
+        "image_id": "cod680",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod680.jpg"
       },
       "genres": [
         {
@@ -6975,6 +7011,9 @@
       "genres": [
         {
           "name": "Shooter"
+        },
+        {
+          "name": "Role-playing (RPG)"
         },
         {
           "name": "Simulator"
@@ -7517,6 +7556,9 @@
         },
         {
           "name": "Adventure"
+        },
+        {
+          "name": "Indie"
         }
       ]
     },
@@ -7808,8 +7850,8 @@
       "slug": "magic-the-gathering-duels-of-the-planeswalkers-2015",
       "name": "Magic: The Gathering - Duels of the Planeswalkers 2015",
       "cover": {
-        "image_id": "zq3yopwdxgbwiforg3l3",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/zq3yopwdxgbwiforg3l3.jpg"
+        "image_id": "codh6k",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codh6k.jpg"
       },
       "genres": [
         {
@@ -9126,8 +9168,8 @@
       "slug": "magic-the-gathering-duels-of-the-planeswalkers-2013",
       "name": "Magic: The Gathering - Duels of the Planeswalkers 2013",
       "cover": {
-        "image_id": "uqzcexfghnshgovzddux",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/uqzcexfghnshgovzddux.jpg"
+        "image_id": "codgmh",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codgmh.jpg"
       },
       "genres": [
         {
@@ -9633,8 +9675,8 @@
       "slug": "the-elder-scrolls-v-skyrim",
       "name": "The Elder Scrolls V: Skyrim",
       "cover": {
-        "image_id": "cobt0i",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobt0i.jpg"
+        "image_id": "cocs1l",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocs1l.jpg"
       },
       "genres": [
         {
@@ -9755,8 +9797,8 @@
       "slug": "vigilante-8-2nd-offense",
       "name": "Vigilante 8: 2nd Offense",
       "cover": {
-        "image_id": "co3b84",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co3b84.jpg"
+        "image_id": "cod75h",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/cod75h.jpg"
       },
       "genres": [
         {
@@ -9855,12 +9897,6 @@
         "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaeoe.jpg"
       },
       "genres": [
-        {
-          "name": "Point-and-click"
-        },
-        {
-          "name": "Platform"
-        },
         {
           "name": "Puzzle"
         },
@@ -14417,8 +14453,8 @@
       "slug": "fighting-force",
       "name": "Fighting Force",
       "cover": {
-        "image_id": "co23ib",
-        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/co23ib.jpg"
+        "image_id": "codvrj",
+        "url": "https://images.igdb.com/igdb/image/upload/t_cover_big/codvrj.jpg"
       },
       "genres": [
         {

@@ -236,6 +236,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Pico Park</title>
+        <published>2023-05-03T00:00:00+00:00</published>
+        <updated>2023-05-03T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/pico-park/"/>
+        <id>https://iplayed.nikolasmoya.com/games/pico-park/</id>
+        
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/pico-park/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Tomb Raider</title>
         <published>2023-03-17T00:00:00+00:00</published>
         <updated>2023-03-17T00:00:00+00:00</updated>
@@ -727,25 +746,6 @@
         <id>https://iplayed.nikolasmoya.com/games/batman-returns/</id>
         
         <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/batman-returns/"></content>
-        
-    </entry>
-    <entry xml:lang="en">
-        <title>Monument Valley</title>
-        <published>2011-08-20T00:00:00+00:00</published>
-        <updated>2011-08-20T00:00:00+00:00</updated>
-        
-        <author>
-          <name>
-            
-              Nikolas Moya
-            
-          </name>
-        </author>
-        
-        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/monument-valley/"/>
-        <id>https://iplayed.nikolasmoya.com/games/monument-valley/</id>
-        
-        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/monument-valley/"></content>
         
     </entry>
     <entry xml:lang="en">

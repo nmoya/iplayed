@@ -179,6 +179,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Marvel Rivals</title>
+        <published>2026-02-04T00:00:00+00:00</published>
+        <updated>2026-02-04T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/marvel-rivals/"/>
+        <id>https://iplayed.nikolasmoya.com/games/marvel-rivals/</id>
+        
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/marvel-rivals/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Cyberpunk 2077</title>
         <published>2025-12-19T00:00:00+00:00</published>
         <updated>2025-12-19T00:00:00+00:00</updated>
@@ -1224,7 +1243,7 @@
         
     </entry>
     <entry xml:lang="en">
-        <title>NieR: Automata</title>
+        <title>NieR:Automata</title>
         <published>2018-09-25T00:00:00+00:00</published>
         <updated>2018-09-25T00:00:00+00:00</updated>
         
@@ -1506,6 +1525,25 @@
         <id>https://iplayed.nikolasmoya.com/games/nioh/</id>
         
         <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/nioh/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>No Man&#x27;s Sky</title>
+        <published>2016-08-10T00:00:00+00:00</published>
+        <updated>2016-08-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/no-man-s-sky/"/>
+        <id>https://iplayed.nikolasmoya.com/games/no-man-s-sky/</id>
+        
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/no-man-s-sky/"></content>
         
     </entry>
     <entry xml:lang="en">

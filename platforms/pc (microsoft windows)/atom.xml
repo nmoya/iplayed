@@ -2079,6 +2079,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>The Witness</title>
+        <published>2020-07-18T00:00:00+00:00</published>
+        <updated>2020-07-18T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/the-witness/"/>
+        <id>https://iplayed.nikolasmoya.com/games/the-witness/</id>
+        
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/the-witness/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>The Room</title>
         <published>2020-05-24T00:00:00+00:00</published>
         <updated>2020-05-24T00:00:00+00:00</updated>
@@ -2456,25 +2475,6 @@
         <id>https://iplayed.nikolasmoya.com/games/slay-the-spire/</id>
         
         <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/slay-the-spire/"></content>
-        
-    </entry>
-    <entry xml:lang="en">
-        <title>The Witness</title>
-        <published>2018-12-28T00:00:00+00:00</published>
-        <updated>2018-12-28T00:00:00+00:00</updated>
-        
-        <author>
-          <name>
-            
-              Nikolas Moya
-            
-          </name>
-        </author>
-        
-        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/the-witness/"/>
-        <id>https://iplayed.nikolasmoya.com/games/the-witness/</id>
-        
-        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/the-witness/"></content>
         
     </entry>
     <entry xml:lang="en">

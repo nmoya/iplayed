@@ -27,6 +27,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Age of Empires</title>
+        <published>2023-04-04T00:00:00+00:00</published>
+        <updated>2023-04-04T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/age-of-empires/"/>
+        <id>https://iplayed.nikolasmoya.com/games/age-of-empires/</id>
+        
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/age-of-empires/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>Age of Empires III</title>
         <published>2022-11-25T00:00:00+00:00</published>
         <updated>2022-11-25T00:00:00+00:00</updated>
@@ -62,6 +81,25 @@
         <id>https://iplayed.nikolasmoya.com/games/tropico-6/</id>
         
         <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/tropico-6/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Factorio</title>
+        <published>2020-08-04T00:00:00+00:00</published>
+        <updated>2020-08-04T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/factorio/"/>
+        <id>https://iplayed.nikolasmoya.com/games/factorio/</id>
+        
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/factorio/"></content>
         
     </entry>
     <entry xml:lang="en">

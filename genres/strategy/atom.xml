@@ -141,6 +141,25 @@
         
     </entry>
     <entry xml:lang="en">
+        <title>Marvel Rivals</title>
+        <published>2026-02-04T00:00:00+00:00</published>
+        <updated>2026-02-04T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Nikolas Moya
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://iplayed.nikolasmoya.com/games/marvel-rivals/"/>
+        <id>https://iplayed.nikolasmoya.com/games/marvel-rivals/</id>
+        
+        <content type="html" xml:base="https://iplayed.nikolasmoya.com/games/marvel-rivals/"></content>
+        
+    </entry>
+    <entry xml:lang="en">
         <title>The Farmer Was Replaced</title>
         <published>2025-10-17T00:00:00+00:00</published>
         <updated>2025-10-17T00:00:00+00:00</updated>
